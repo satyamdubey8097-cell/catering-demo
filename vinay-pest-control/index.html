@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pest Control Services | Mumbai</title>
+<meta name="description" content="Pest control for restaurants, offices, societies and homes in Mumbai. Every visit photographed, every certificate on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#06110C;--deep:#0B1D15;--ink:#0F1C16;--g:#2BD67B;--g2:#12A150;--g3:#0B7A3B;--mint:#E8F7EE;--paper:#F6FAF7;--amb:#FFB020;--red:#E5484D;--mu:#5B6B63;--line:#DDE8E1;--wa:#25D366;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--amb);outline-offset:3px;border-radius:6px}
+.mono{font-family:'JetBrains Mono',monospace}
+
+#ribbon{background:#000;color:#cfe;font-size:13px;text-align:center;padding:9px 14px;position:relative;z-index:60}
+#ribbon b{color:#fff}
+#ribbon a{color:var(--g);font-weight:600;margin-left:6px;text-decoration:underline;text-underline-offset:3px}
+
+nav.top{position:sticky;top:0;z-index:50;background:rgba(6,17,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:0}
+.mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--g),var(--g3));display:grid;place-items:center;font:800 14px Sora;color:#04110A;flex:none}
+.brand b{display:block;font:700 16px Sora;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand small{display:block;font-size:11.5px;color:#9fc3af;letter-spacing:.04em}
+.links{display:flex;gap:26px;font-size:14px;color:#c9dcd1}
+.links a{text-decoration:none}.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn svg{width:18px;height:18px}
+.btn-g{background:var(--g);color:#04110A;box-shadow:0 10px 30px -10px rgba(43,214,123,.7)}
+.btn-g:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(43,214,123,.8)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-dark{background:var(--ink);color:#fff}
+.nav-cta{padding:10px 18px;font-size:14px}
+
+/* ---------- STORY ---------- */
+.story{position:relative;background:var(--night);color:#fff}
+.js .story{height:640vh}
+.stage{position:relative;overflow:hidden;background:var(--night)}
+.js .stage{position:sticky;top:0;height:100vh;height:100svh}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.js .noscript-only{display:none}
+.copy{position:relative;z-index:5;padding:120px 6vw 60px;max-width:640px}
+.js .copy{position:absolute;left:0;top:0;bottom:0;width:min(46vw,600px);padding:0;max-width:none}
+.ch{margin-bottom:44px}
+.js .ch{position:absolute;left:6vw;right:0;top:50%;margin:0;opacity:0;will-change:transform,opacity;pointer-events:none}
+.js .ch.on{pointer-events:auto}
+.ch .t{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;color:var(--g);text-transform:uppercase;display:inline-flex;align-items:center;gap:8px;margin-bottom:16px}
+.ch .t::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px rgba(43,214,123,.18)}
+.ch h1,.ch h2{font-size:clamp(34px,4.4vw,64px);font-weight:700;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+.ch h1 em,.ch h2 em{font-style:normal;color:var(--g);display:block}
+.ch p{margin-top:16px;font-size:clamp(15px,1.25vw,18px);color:#cfe1d6;max-width:470px;text-shadow:0 1px 16px rgba(0,0,0,.7)}
+.ch .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.ch .who{margin-top:14px;font-size:14px;color:#9fc3af}
+.shade{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(6,17,12,.86) 0%,rgba(6,17,12,.55) 32%,rgba(6,17,12,0) 58%)}
+.clock{position:absolute;z-index:6;top:86px;left:6vw;display:flex;align-items:center;gap:10px;font:700 15px 'JetBrains Mono',monospace;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.14);padding:8px 14px;border-radius:999px;backdrop-filter:blur(8px)}
+.clock i{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 12px var(--red)}
+.hint{position:absolute;z-index:6;left:50%;bottom:26px;transform:translateX(-50%);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9fc3af;display:flex;flex-direction:column;align-items:center;gap:8px}
+.hint span{width:22px;height:34px;border:2px solid #9fc3af;border-radius:12px;position:relative}
+.hint span::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:7px;margin-left:-2px;border-radius:2px;background:#9fc3af;animation:wheel 1.6s infinite}
+@keyframes wheel{0%{transform:translateY(0);opacity:1}100%{transform:translateY(12px);opacity:0}}
+.bar{position:absolute;z-index:6;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.08)}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--amb))}
+
+/* job card HUD */
+.job{position:absolute;z-index:6;right:4vw;top:50%;transform:translateY(-50%);width:340px;background:rgba(9,22,16,.78);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
+.job header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
+.job header b{font:700 15px Sora;display:block}
+.job header small{font-size:11.5px;color:#8fb3a0}
+.chip{font:700 11px Inter;padding:5px 10px;border-radius:999px;white-space:nowrap;transition:background .3s,color .3s}
+.chip.high{background:rgba(229,72,77,.18);color:#ff8f92}
+.chip.mid{background:rgba(255,176,32,.18);color:var(--amb)}
+.chip.ok{background:rgba(43,214,123,.18);color:var(--g)}
+.prog{height:6px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden;margin-bottom:14px}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g2),var(--g))}
+.rows{list-style:none;display:grid;gap:8px}
+.rows li{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#d7e7dd;opacity:.22;transform:translateX(8px);transition:opacity .35s,transform .35s}
+.rows li.on{opacity:1;transform:none}
+.rows li svg{width:17px;height:17px;flex:none;margin-top:1px;color:var(--g)}
+.rows li b{color:#fff;font-weight:600}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.thumbs div{aspect-ratio:1;border-radius:9px;background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.15);display:grid;place-items:end start;padding:5px;font-size:9.5px;color:#8fb3a0;overflow:hidden;position:relative;transition:all .35s}
+.thumbs div.on{border:1px solid rgba(43,214,123,.5);color:#fff;background:linear-gradient(160deg,#294536,#11261c)}
+.thumbs div.on::before{content:"";position:absolute;right:5px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2304110A' stroke-width='4'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/8px no-repeat}
+.job .foot{margin-top:12px;display:flex;justify-content:space-between;font-size:11px;color:#8fb3a0}
+.toast{display:none}
+
+/* ---------- SECTIONS ---------- */
+section{position:relative}
+.pad{padding:110px 0}
+.kick{font:700 12.5px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--g2);margin-bottom:14px;display:block}
+.h2{font-size:clamp(30px,3.6vw,50px);font-weight:700}
+.h2 em{font-style:normal;color:var(--g2)}
+.lead{color:var(--mu);font-size:18px;max-width:620px;margin-top:16px}
+.intro{background:#fff;border-bottom:1px solid var(--line)}
+.intro .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.figs div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.figs b{font:800 32px Sora;display:block;color:var(--ink)}
+.figs span{font-size:13.5px;color:var(--mu)}
+#sampleNote{grid-column:1/-1;font-size:12.5px;color:var(--mu)}
+.who-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.who-row span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.s{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.s:hover{transform:translateY(-4px);box-shadow:0 24px 50px -24px rgba(11,122,59,.35)}
+.s .ic{width:52px;height:52px;border-radius:15px;background:var(--mint);display:grid;place-items:center;margin-bottom:18px;color:var(--g3)}
+.s .ic svg{width:28px;height:28px}
+.s h3{font-size:20px;margin-bottom:8px}
+.s p{color:var(--mu);font-size:15px}
+.s .tag{position:absolute;top:22px;right:22px;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--g3);background:var(--mint);padding:4px 10px;border-radius:999px}
+
+.sys{background:var(--deep);color:#fff;overflow:hidden}
+.sys::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 400px at 85% 10%,rgba(43,214,123,.16),transparent 70%),radial-gradient(500px 400px at 0% 100%,rgba(255,176,32,.08),transparent 70%)}
+.sys .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.sys .kick{color:var(--g)}
+.sys .h2 em{color:var(--g)}
+.sys .lead{color:#b5cdbf}
+.dash{background:#0E2419;border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:22px;box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
+.dash-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.dash-h b{font:700 16px Sora}
+.dash-h small{font-size:12px;color:#8fb3a0}
+.seg{display:inline-flex;background:rgba(255,255,255,.06);border-radius:999px;padding:4px}
+.seg button{background:none;border:0;color:#b5cdbf;font:600 12.5px Inter;padding:7px 13px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--g);color:#04110A}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+.kpis div{background:rgba(255,255,255,.05);border-radius:12px;padding:11px}
+.kpis b{font:800 22px Sora;display:block}
+.kpis span{font-size:11.5px;color:#8fb3a0}
+.kpis .late b{color:var(--amb)}
+.feed{display:grid;gap:7px;min-height:262px}
+.fr{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;background:rgba(255,255,255,.04);border-radius:12px;padding:9px 11px;font-size:13px;animation:slide .5s ease}
+@keyframes slide{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.fr .av{width:34px;height:34px;border-radius:10px;background:#1c3a2b;display:grid;place-items:center;font:700 12px Sora;color:var(--g)}
+.fr b{display:block;font-weight:600;color:#fff}
+.fr small{color:#8fb3a0;font-size:12px}
+.st{font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.st.done{background:rgba(43,214,123,.16);color:var(--g)}
+.st.prog2{background:rgba(255,255,255,.1);color:#d7e7dd}
+.st.late{background:rgba(255,176,32,.18);color:var(--amb)}
+.feats{display:grid;gap:18px;margin-top:30px}
+.ft{display:flex;gap:16px}
+.ft .ic{width:46px;height:46px;border-radius:13px;background:rgba(43,214,123,.12);display:grid;place-items:center;color:var(--g);flex:none}
+.ft .ic svg{width:24px;height:24px}
+.ft h3{font-size:17px;margin-bottom:3px}
+.ft p{color:#b5cdbf;font-size:15px}
+.sample{font-size:12px;color:#8fb3a0;margin-top:12px}
+
+.cert-sec .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.cert{background:#fff;border-radius:18px;box-shadow:0 40px 80px -30px rgba(15,28,22,.35),0 0 0 1px var(--line);padding:30px;position:relative;transform:rotate(-1.2deg)}
+.cert::after{content:"EXAMPLE";position:absolute;right:24px;bottom:22px;font:800 13px Sora;letter-spacing:.2em;color:rgba(18,161,80,.25);border:2px solid rgba(18,161,80,.25);padding:4px 10px;border-radius:8px;transform:rotate(-8deg)}
+.cert-h{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:16px}
+.cert-h b{font:800 19px Sora;display:block}
+.cert-h small{color:var(--mu);font-size:12.5px}
+.cert-h .mark{width:44px;height:44px}
+.cert table{width:100%;border-collapse:collapse;font-size:13.5px}
+.cert td{padding:8px 0;border-bottom:1px dashed var(--line);vertical-align:top}
+.cert td:first-child{color:var(--mu);width:42%}
+.cert td b{font-weight:600}
+.cert-f{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:14px}
+.qr{width:64px;height:64px;border-radius:8px;background:conic-gradient(from 90deg,#0F1C16 25%,#fff 0 50%,#0F1C16 0 75%,#fff 0) 0 0/16px 16px;border:5px solid #fff;outline:1px solid var(--line);flex:none}
+.otp{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--g3);background:var(--mint);padding:6px 11px;border-radius:999px}
+.ticks{list-style:none;display:grid;gap:14px;margin-top:28px}
+.ticks li{display:flex;gap:12px;font-size:16px}
+.ticks svg{width:22px;height:22px;color:var(--g2);flex:none;margin-top:2px}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px;counter-reset:s}
+.stp{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;position:relative}
+.stp::before{counter-increment:s;content:"0" counter(s);font:800 44px Sora;color:var(--mint);-webkit-text-stroke:1.5px var(--g2);display:block;margin-bottom:10px;line-height:1}
+.stp h3{font-size:18px;margin-bottom:6px}
+.stp p{color:var(--mu);font-size:14.5px}
+
+.faq{max-width:820px;margin:44px auto 0}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font:600 18px Sora;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--g2);line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mu);margin-top:10px;max-width:700px}
+
+.contact{background:linear-gradient(180deg,var(--paper),#fff)}
+.cbox{display:grid;grid-template-columns:1fr 1.15fr;border-radius:28px;overflow:hidden;box-shadow:0 40px 90px -40px rgba(15,28,22,.4);background:#fff}
+.cside{background:var(--deep);color:#fff;padding:44px;position:relative;overflow:hidden}
+.cside::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-160px;bottom:-160px;background:radial-gradient(circle,rgba(43,214,123,.25),transparent 70%)}
+.cside h2{font-size:34px;position:relative}
+.cside h2 em{font-style:normal;color:var(--g)}
+.cside p{color:#b5cdbf;margin-top:12px;position:relative}
+.cl{margin-top:30px;display:grid;gap:16px;position:relative}
+.cl div span{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8fb3a0}
+.cl div b{font:600 18px Sora}
+form#enq{padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form#enq label{display:grid;gap:7px;font-size:13.5px;font-weight:600}
+form#enq .full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:15px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g2);background:#fff}
+form#enq .btn{grid-column:1/-1;padding:16px}
+
+footer{background:var(--night);color:#9fc3af;padding:70px 0 34px;overflow:hidden}
+footer .big{font:800 clamp(40px,8vw,118px) Sora;color:#fff;letter-spacing:-.04em;line-height:1;opacity:.95;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fb{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font-size:13px}
+.fb a{color:var(--g)}
+
+#waBtn{position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);transition:transform .2s}
+#waBtn:hover{transform:scale(1.07)}
+#waBtn svg{width:30px;height:30px;fill:#fff}
+
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;transform:none}
+
+@media (max-width:1100px){.job{width:300px}.links{display:none}}
+@media (max-width:980px){
+  .intro .wrap,.sys .wrap,.cert-sec .wrap,.cbox{grid-template-columns:1fr}
+  .svc{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}
+  .cert{transform:none}
+}
+@media (max-width:820px){
+  .js .copy{width:100%}
+  .js .ch{left:22px;right:22px;top:118px}
+  .ch h1,.ch h2{font-size:clamp(30px,8.6vw,44px)}
+  .ch p{font-size:15px;max-width:none}
+  .shade{background:linear-gradient(180deg,rgba(6,17,12,.92) 0%,rgba(6,17,12,.7) 38%,rgba(6,17,12,0) 62%)}
+  .clock{top:76px;left:22px;font-size:13px;padding:6px 12px}
+  .job{display:none}
+  .toast{display:flex;position:absolute;z-index:6;left:14px;right:14px;bottom:20px;gap:10px;align-items:center;background:rgba(9,22,16,.86);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px 14px;font-size:13px;color:#d7e7dd;backdrop-filter:blur(12px)}
+  .toast svg{width:18px;height:18px;color:var(--g);flex:none}
+  .toast .chip{margin-left:auto}
+  .hint{display:none}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  .nav-cta{display:none}
+  .pad{padding:80px 0}
+  .svc,.steps,.figs{grid-template-columns:1fr}
+  .figs{grid-template-columns:1fr 1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  form#enq{grid-template-columns:1fr;padding:26px}
+  .cside{padding:30px}
+  .ch .cta .btn{width:100%}
+  .cert{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none}
+}
+.curtain{position:fixed;inset:0;z-index:200;background:var(--night);display:grid;place-items:center;transition:opacity .9s ease .2s,visibility 0s 1.1s}
+.curtain .mark{width:74px;height:74px;font-size:26px;border-radius:22px;animation:pop 1s cubic-bezier(.2,.8,.2,1) both}
+.curtain p{font:700 15px Sora;color:#fff;letter-spacing:.18em;text-transform:uppercase;margin-top:16px;text-align:center;animation:up .9s .25s both}
+.curtain.go{opacity:0;visibility:hidden}
+@keyframes pop{from{transform:scale(.4) rotate(-20deg);opacity:0}}@keyframes up{from{transform:translateY(14px);opacity:0}}
+.rv{transition-duration:1s!important;transition-timing-function:cubic-bezier(.16,1,.3,1)!important}
+.btn{transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s}.btn:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.curtain{display:none}}
+</style>
+</head>
+<body>
+<div class="curtain" id="curtain" aria-hidden="true"><div><span class="mark" style="display:grid;place-items:center;margin:auto">VP</span><p>Vinay Pest Control</p></div></div>
+
+
+<nav class="top" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" data-f="initials">VP</span><span><b data-f="name">Vinay Pest Control</b><small>Pest control services</small></span></a>
+    <div class="links"><a href="#services">Services</a><a href="#how">How we work</a><a href="#certificate">Service report</a><a href="#contact">Contact</a></div>
+    <a class="btn btn-g nav-cta" href="#contact">Book an inspection</a>
+  </div>
+</nav>
+
+<!-- ================= SCROLL STORY ================= -->
+<section class="story" id="top" aria-label="One night in a restaurant kitchen">
+  <div class="stage">
+    <svg id="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16291F"/><stop offset="1" stop-color="#0E1C15"/></linearGradient>
+        <pattern id="tiles" width="56" height="40" patternUnits="userSpaceOnUse"><rect width="56" height="40" fill="#1B3126"/><path d="M0 .5H56M.5 0V40" stroke="#264237" stroke-width="1.4"/></pattern>
+        <linearGradient id="dawnG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FC6F0"/><stop offset=".6" stop-color="#FFD39A"/><stop offset="1" stop-color="#FFB27A"/></linearGradient>
+        <radialGradient id="coneG" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#FFF3C9" stop-opacity=".55"/><stop offset="1" stop-color="#FFF3C9" stop-opacity="0"/></radialGradient>
+        <linearGradient id="spillG" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFE7A8" stop-opacity=".5"/><stop offset="1" stop-color="#FFE7A8" stop-opacity="0"/></linearGradient>
+        <radialGradient id="mistG"><stop offset="0" stop-color="#DFFFEA" stop-opacity=".75"/><stop offset="1" stop-color="#DFFFEA" stop-opacity="0"/></radialGradient>
+        <g id="roach">
+          <path d="M-9-6-15-12M-9 6-15 12M0-7-3-14M0 7-3 14M8-6 12-12M8 6 12 12" stroke="#3A2414" stroke-width="2" stroke-linecap="round"/>
+          <ellipse cx="0" cy="0" rx="15" ry="8" fill="#6B3F1D"/>
+          <path d="M-12 0H12" stroke="#4A2A12" stroke-width="1.5"/>
+          <ellipse cx="14" cy="0" rx="5" ry="5" fill="#4A2A12"/>
+          <path d="M17-2Q28-10 34-6M17 2Q28 10 34 6" stroke="#4A2A12" stroke-width="1.4" fill="none"/>
+        </g>
+      </defs>
+
+      <!-- room -->
+      <rect width="1440" height="900" fill="url(#wallG)"/>
+      <rect x="0" y="300" width="1440" height="262" fill="url(#tiles)"/>
+      <!-- window -->
+      <g>
+        <rect x="120" y="96" width="300" height="190" rx="8" fill="#0B1B2E"/>
+        <rect id="dawn" x="120" y="96" width="300" height="190" rx="8" fill="url(#dawnG)" opacity="0"/>
+        <circle id="moon" cx="350" cy="150" r="20" fill="#E9F1FF" opacity=".9"/>
+        <circle id="sun" cx="210" cy="300" r="28" fill="#FFE29A" opacity="0"/>
+        <path d="M120 96h300v190H120z M270 96v190 M120 191h300" fill="none" stroke="#3B5446" stroke-width="10"/>
+      </g>
+      <!-- shelf + jars -->
+      <rect x="520" y="226" width="380" height="12" rx="3" fill="#3B5446"/>
+      <rect x="548" y="176" width="40" height="50" rx="8" fill="#2E4A3C"/><rect x="600" y="190" width="34" height="36" rx="7" fill="#355445"/><rect x="648" y="168" width="44" height="58" rx="9" fill="#2E4A3C"/><rect x="706" y="186" width="34" height="40" rx="7" fill="#355445"/><rect x="756" y="172" width="46" height="54" rx="9" fill="#2E4A3C"/><rect x="816" y="188" width="34" height="38" rx="7" fill="#355445"/>
+      <!-- hood -->
+      <path d="M990 150H1170L1200 262H960Z" fill="#2B4337"/><rect x="1050" y="0" width="60" height="150" fill="#24392F"/>
+      <!-- lamp -->
+      <path d="M720 0V70" stroke="#3B5446" stroke-width="3"/><path d="M690 70H750L770 100H670Z" fill="#3B5446"/>
+      <path id="cone" d="M670 100H770L1000 900H440Z" fill="url(#coneG)" opacity="0"/>
+      <circle id="bulb" cx="720" cy="102" r="9" fill="#556b5f"/>
+      <!-- counter -->
+      <rect x="0" y="548" width="1440" height="30" fill="#33493E"/><rect x="0" y="548" width="1440" height="5" fill="#4A6457"/>
+      <!-- sink -->
+      <rect x="560" y="540" width="190" height="14" rx="4" fill="#5C7468"/><path d="M640 540V500Q640 486 656 486H672" stroke="#7D958A" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <!-- stove -->
+      <rect x="990" y="526" width="190" height="24" rx="5" fill="#26352E"/><ellipse cx="1040" cy="526" rx="30" ry="5" fill="#111"/><ellipse cx="1130" cy="526" rx="30" ry="5" fill="#111"/><rect x="1018" y="490" width="62" height="36" rx="6" fill="#4A6457"/>
+      <!-- cabinets -->
+      <rect x="0" y="578" width="1440" height="284" fill="#12231A"/>
+      <g fill="#162B21" stroke="#22392E" stroke-width="3">
+        <rect x="40" y="596" width="200" height="250" rx="6"/><rect x="250" y="596" width="200" height="250" rx="6"/><rect x="460" y="596" width="200" height="250" rx="6"/><rect x="670" y="596" width="200" height="250" rx="6"/><rect x="880" y="596" width="150" height="250" rx="6"/><rect x="1040" y="596" width="150" height="250" rx="6"/>
+      </g>
+      <g fill="#4A6457"><rect x="220" y="700" width="6" height="40" rx="3"/><rect x="264" y="700" width="6" height="40" rx="3"/><rect x="640" y="700" width="6" height="40" rx="3"/><rect x="684" y="700" width="6" height="40" rx="3"/><rect x="1010" y="700" width="6" height="40" rx="3"/><rect x="1054" y="700" width="6" height="40" rx="3"/></g>
+      <rect x="0" y="862" width="1440" height="38" fill="#0A1510"/>
+      <!-- door -->
+      <rect x="1226" y="250" width="170" height="612" fill="#0A1510"/>
+      <rect id="spill" x="900" y="250" width="326" height="612" fill="url(#spillG)" opacity="0"/>
+      <rect x="1226" y="250" width="170" height="612" fill="#FFE7A8" id="doorway" opacity="0"/>
+      <rect id="door" x="1226" y="250" width="170" height="612" fill="#2B4337" stroke="#3B5446" stroke-width="6"/>
+      <circle id="knob" cx="1246" cy="560" r="7" fill="#7D958A"/>
+
+      <!-- darkness -->
+      <rect id="dark" width="1440" height="900" fill="#020805" opacity=".42"/>
+
+      <!-- gel points -->
+      <g id="gels" fill="#FFB020"></g>
+      <!-- zone checks -->
+      <g id="checks"></g>
+      <!-- roaches -->
+      <g id="roaches"></g>
+
+      <!-- technician -->
+      <g id="tech" opacity="0">
+        <g id="legL"><rect x="-26" y="-132" width="24" height="132" rx="10" fill="#173A2A"/><rect x="-34" y="-12" width="36" height="14" rx="6" fill="#0A0F0C"/></g>
+        <g id="legR"><rect x="2" y="-132" width="24" height="132" rx="10" fill="#1C4532"/><rect x="-6" y="-12" width="36" height="14" rx="6" fill="#0A0F0C"/></g>
+        <rect x="26" y="-246" width="44" height="104" rx="14" fill="#A9BDB3"/><rect x="34" y="-262" width="18" height="20" rx="5" fill="#7D958A"/>
+        <rect x="-44" y="-258" width="88" height="138" rx="22" fill="#18A058"/>
+        <rect x="-44" y="-200" width="88" height="10" fill="#0E7A40"/>
+        <rect x="-30" y="-238" width="26" height="16" rx="3" fill="#E8F7EE"/>
+        <g id="arm"><rect x="-58" y="-252" width="22" height="100" rx="11" fill="#15924F"/><circle cx="-47" cy="-150" r="11" fill="#C68B5E"/>
+          <g id="wand"><path d="M-47-150L-190-150" stroke="#D7E2DC" stroke-width="7" stroke-linecap="round"/><rect x="-206" y="-157" width="20" height="14" rx="4" fill="#FFB020"/></g>
+        </g>
+        <path d="M58-170Q90-120 40-120" stroke="#2C3B33" stroke-width="5" fill="none"/>
+        <circle cx="0" cy="-288" r="28" fill="#C68B5E"/>
+        <path d="M-30-296Q0-334 30-296Z" fill="#0E7A40"/><rect x="-46" y="-300" width="40" height="9" rx="4" fill="#0E7A40"/>
+        <rect x="-22" y="-282" width="34" height="20" rx="8" fill="#DDEFF7"/>
+        <circle cx="-12" cy="-294" r="3" fill="#1b1b1b"/>
+      </g>
+      <!-- mist -->
+      <g id="mist"></g>
+      <!-- flash -->
+      <rect id="flash" width="1440" height="900" fill="#fff" opacity="0"/>
+    </svg>
+
+    <div class="shade"></div>
+    <div class="clock" aria-hidden="true"><i></i><span id="clk">11:40 PM</span></div>
+
+    <div class="copy">
+      <div class="ch" data-a="0" data-b=".17">
+        <span class="t">11:40 PM, a restaurant kitchen</span>
+        <h1>The kitchen is closed. <em>They just opened.</em></h1>
+        <p>The last cook leaves, the lights go off, and within minutes they come out of every drain, crack and cabinet.</p>
+        <p class="who"><b data-f="name">Vinay Pest Control</b> handles nights like this across <span data-f="area">Mumbai</span>.</p>
+      </div>
+      <div class="ch" data-a=".17" data-b=".33">
+        <span class="t">11:52 PM</span>
+        <h2>Our technician arrives. <em>Right on time.</em></h2>
+        <p>After closing, when the kitchen is empty. No disturbance to your staff or your customers.</p>
+      </div>
+      <div class="ch" data-a=".33" data-b=".52">
+        <span class="t">12:10 AM</span>
+        <h2>Gel. Spray. Every corner. <em>Nothing missed.</em></h2>
+        <p>Under the sink, behind the stove, inside the drains. Gel where they hide, spray where they travel.</p>
+      </div>
+      <div class="ch" data-a=".52" data-b=".68">
+        <span class="t">12:40 AM</span>
+        <h2>Chemical, dose, area. <em>All written down.</em></h2>
+        <p>No "spray ho gaya" guesswork. What was used, where and how much, noted on your service report.</p>
+      </div>
+      <div class="ch" data-a=".68" data-b=".85">
+        <span class="t">7:30 AM</span>
+        <h2>Morning check. <em>Report on WhatsApp.</em></h2>
+        <p>Your service report is on your phone before the first customer walks in. The next visit is already planned.</p>
+      </div>
+      <div class="ch" data-a=".85" data-b="1.01">
+        <span class="t">Next morning</span>
+        <h2>Same kitchen. <em>Zero uninvited guests.</em></h2>
+        <p>Restaurants, offices, societies and homes. Treated properly, every single time.</p>
+        <div class="cta"><a class="btn btn-g" href="#contact">Book an inspection</a><a class="btn btn-ghost" href="tel:+918108101305">Call 81081 01305</a></div>
+      </div>
+    </div>
+
+    <aside class="job" aria-label="Example service report">
+      <header><div><b>Service report</b><small>Restaurant kitchen, example</small></div><span class="chip high" id="chip">Infestation: High</span></header>
+      <div class="prog"><i id="jprog"></i></div>
+      <ul class="rows" id="rows">
+        <li data-at=".2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span><b>Arrived 11:52 PM</b>, kitchen inspected</span></li>
+        <li data-at=".37"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span><b>Gel bait</b>, 14 points</span></li>
+        <li data-at=".45"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span><b>Spray</b>, kitchen and drains, 450 sq ft</span></li>
+        <li data-at=".56"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span><b>Chemical and dose</b> noted</span></li>
+        <li data-at=".72"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span><b>Checked</b> with the manager</span></li>
+        <li data-at=".78"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span><b>Report sent</b> on WhatsApp</span></li>
+        <li data-at=".86"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span><b>Next visit</b> planned</span></li>
+      </ul>
+      <div class="thumbs" id="thumbs"><div data-at=".38">Sink</div><div data-at=".42">Stove</div><div data-at=".46">Drain</div><div data-at=".5">Cabinets</div></div>
+      <div class="foot"><span>Vinay Pest Control</span><span id="jtime" class="mono">--:--</span></div>
+    </aside>
+    <div class="toast" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg><span id="toastTxt">Kitchen closed for the night</span><span class="chip high" id="chip2">High</span></div>
+    <div class="hint" id="hint"><span></span>Scroll</div>
+    <div class="bar"><i id="bar"></i></div>
+  </div>
+</section>
+
+<!-- ================= INTRO ================= -->
+<section class="intro pad">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kick" data-f="tag">Pest control in Mumbai</span>
+      <h2 class="h2"><span data-f="name">Vinay Pest Control</span> keeps pests out. <em>For good.</em></h2>
+      <p class="lead">Cockroaches, termites, bed bugs, mosquitoes and rodents, treated by trained technicians across <span data-f="area">Mumbai</span>. Personal attention from the owner, honest advice, and a service report after every visit.</p>
+      <div class="who-row"><span>Restaurants and cloud kitchens</span><span>Hotels</span><span>Offices</span><span>Hospitals and clinics</span><span>Housing societies</span><span>Homes</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="pad" id="services">
+  <div class="wrap">
+    <div class="rv"><span class="kick">Services</span><h2 class="h2">Whatever got in, <em>we get it out.</em></h2></div>
+    <div class="svc">
+      <div class="s rv"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="16" cy="17" rx="6" ry="9"/><path d="M16 8V5M12 6 9 3M20 6l3-3M10 14H5M10 20H5M22 14h5M22 20h5M16 12v14"/></svg></div><h3>Cockroach and ants</h3><p>Odourless gel bait and targeted spray. Kitchens stay open the next morning.</p></div>
+      <div class="s rv"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 26h24M8 26V12l8-6 8 6v14"/><path d="M12 26v-6h8v6M11 15h2M19 15h2"/></svg></div><h3>Termite treatment</h3><p>Pre and post construction drilling and injection, with a written warranty period.</p></div>
+      <div class="s rv"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="14" width="24" height="10" rx="3"/><path d="M4 24v3M28 24v3M8 14v-4a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v4"/></svg></div><h3>Bed bugs</h3><p>Mattress, frame and furniture treatment in two visits, for homes, hostels and hotels.</p></div>
+      <div class="s rv"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 12v10M16 12l-7-5M16 12l7-5M12 17l-6 2M20 17l6 2M12 21l-5 4M20 21l5 4"/><circle cx="16" cy="10" r="2"/></svg></div><h3>Mosquito and flies</h3><p>Fogging and larvae control for societies, campuses and construction sites.</p></div>
+      <div class="s rv"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 20c0-6 5-10 11-10 5 0 9 3 9 8 0 3-2 5-5 5H9c-2 0-3-1-3-3z"/><circle cx="11" cy="9" r="3"/><path d="M26 22c3 0 4 3 2 5"/></svg></div><h3>Rodent control</h3><p>Bait stations, glue boards and entry-point sealing, with monthly monitoring.</p></div>
+      <div class="s rv"><span class="tag">Most booked</span><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="6" width="22" height="21" rx="3"/><path d="M5 12h22M11 3v6M21 3v6M10 18l3 3 6-6"/></svg></div><h3>Yearly contracts (AMC)</h3><p>Scheduled visits for restaurants, offices and societies. Reminders go out automatically.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= CERTIFICATE ================= -->
+<section class="cert-sec pad" id="certificate">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kick">For restaurants and food businesses</span>
+      <h2 class="h2">A report you can <em>show the inspector.</em></h2>
+      <p class="lead">Restaurants and food businesses need pest control records for food safety audits. After every visit you get a clear service report on WhatsApp.</p>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Date, time, technician and treated areas</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Chemical used and quantity</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Sent to your WhatsApp the same day</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Every past certificate, one tap away</li>
+      </ul>
+    </div>
+    <div class="cert rv" aria-label="Example service report">
+      <div class="cert-h"><div><b>Pest Control Service Report</b><small>No. PC-2026-2417 &nbsp;|&nbsp; <span data-f="name">Vinay Pest Control</span></small></div><span class="mark" data-f="initials">VP</span></div>
+      <table>
+        <tr><td>Premises</td><td><b>Restaurant kitchen, Andheri (example)</b></td></tr>
+        <tr><td>Date and time</td><td><b>17 Dec, 11:52 PM to 12:58 AM</b></td></tr>
+        <tr><td>Treatment</td><td><b>Cockroach gel bait (14 points), spray (450 sq ft)</b></td></tr>
+        <tr><td>Areas</td><td><b>Sink, stove, drains, storage cabinets</b></td></tr>
+        <tr><td>Technician</td><td><b>Vinay Pest Control team</b></td></tr>
+        <tr><td>Next visit</td><td><b>15 January</b></td></tr>
+      </table>
+      <div class="cert-f"><span class="otp"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Checked with the manager, 7:30 AM</span><span class="qr" aria-hidden="true"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STEPS ================= -->
+<section class="pad" id="how" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="rv"><span class="kick">How it works</span><h2 class="h2">Four steps. <em>No surprises.</em></h2></div>
+    <div class="steps">
+      <div class="stp rv"><h3>Call or WhatsApp</h3><p>Tell us the place and the problem. We give a time slot the same day.</p></div>
+      <div class="stp rv"><h3>Inspection</h3><p>We check the source and size of the problem, then quote in writing.</p></div>
+      <div class="stp rv"><h3>Treatment</h3><p>Done after hours for businesses, with photos of every point treated.</p></div>
+      <div class="stp rv"><h3>Report and follow-up</h3><p>Service report on WhatsApp, and the next visit planned with you.</p></div>
+    </div>
+    <div class="faq">
+      <details class="rv"><summary>Is it safe for children and pets?</summary><p>We use treatments suited to the space, and tell you clearly how long to keep children and pets away, if at all. Gel treatments usually need no evacuation.</p></details>
+      <details class="rv"><summary>Do I need to close my restaurant?</summary><p>No. Treatments for kitchens are done after closing time, and the kitchen is ready the next morning.</p></details>
+      <details class="rv"><summary>How often should a restaurant get pest control?</summary><p>Most food businesses keep a yearly contract with regular visits. We suggest a schedule after the inspection, based on your kitchen.</p></details>
+      <details class="rv"><summary>What if the pests come back?</summary><p>Call or WhatsApp us. Contract clients are looked after between visits too.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact pad" id="contact">
+  <div class="wrap">
+    <div class="cbox rv">
+      <div class="cside">
+        <h2>Book an <em>inspection.</em></h2>
+        <p>Tell us the place and the problem. We'll reply on WhatsApp with a time slot.</p>
+        <div class="cl">
+          <div><span>Call or WhatsApp</span><b data-f="phone">+91 81081 01305</b></div>
+          <div><span>Serving</span><b data-f="area">Mumbai</b></div>
+          <div><span>Owner</span><b>Vinay</b></div>
+        </div>
+      </div>
+      <form id="enq">
+        <label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
+        <label>Phone<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="10-digit mobile"></label>
+        <label>Place<select name="place"><option>Restaurant or kitchen</option><option>Office</option><option>Housing society</option><option>Hospital or clinic</option><option>Home</option><option>Other</option></select></label>
+        <label>Problem<select name="problem"><option>Cockroaches</option><option>Termites</option><option>Bed bugs</option><option>Mosquitoes</option><option>Rats</option><option>Yearly contract</option></select></label>
+        <label class="full">Area<input name="area" placeholder="e.g. Andheri East"></label>
+        <button class="btn btn-g" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Send on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="big" data-f="name">Vinay Pest Control</div>
+    <div class="fb">
+      <span>&copy; <span id="yr">2026</span> <span data-f="name">Vinay Pest Control</span>, <span data-f="area">Mumbai</span>. Illustrations drawn in code.</span>
+      <span>Website by <a href="https://baxa.in" target="_blank" rel="noopener">Baxa Automation</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<a id="waBtn" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+
+<script>
+/* Vinay Pest Control. Optional URL parameters, e.g. ?n=Shield%20Pest%20Control&a=Andheri&p=9876543210&y=12&j=3000&c=250 */
+document.documentElement.classList.add('js');addEventListener('load',()=>setTimeout(()=>{const c=document.getElementById('curtain');c&&c.classList.add('go')},650));setTimeout(()=>{const c=document.getElementById('curtain');c&&c.classList.add('go')},2600);
+const D=window.DEMO||{};
+const P=new URLSearchParams(location.search);
+const g=(k,def)=>(D[k]!=null?D[k]:(P.get(k)!=null?P.get(k):def));
+const given=k=>D[k]!=null||P.get(k)!=null;
+const AGENCY='919967672640';
+const name=g('n','Vinay Pest Control'),area=g('a','Mumbai'),phoneRaw=(g('p','8108101305')||'').replace(/\D/g,'');
+const initials=name.split(/\s+/).filter(w=>/[A-Za-z]/.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join('')||'YC';
+const phoneTxt=phoneRaw?'+91 '+phoneRaw.slice(-10,-5)+' '+phoneRaw.slice(-5):'+91 98XXX XXXXX';
+const fill={name,area,initials,phone:phoneTxt,tag:g('tag','Pest control in '+area),years:g('y','12')+'+',jobs:Number(g('j','3000')).toLocaleString('en-IN')+'+',clients:g('c','250')+'+'};
+document.querySelectorAll('[data-f]').forEach(el=>{const v=fill[el.dataset.f];if(v!=null)el.textContent=v});
+document.title=name+' | Pest Control Services, '+area;
+document.getElementById('yr').textContent=new Date().getFullYear();
+const waTo=phoneRaw?(phoneRaw.length===10?'91'+phoneRaw:phoneRaw):AGENCY;
+document.getElementById('waBtn').href='https://wa.me/'+waTo+'?text='+encodeURIComponent('Hello '+name+', I need pest control for my place.');
+document.getElementById('enq').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+  const t='Hello '+name+',\nI need pest control.\n\nName: '+f.get('name')+'\nPhone: '+f.get('phone')+'\nPlace: '+f.get('place')+'\nProblem: '+f.get('problem')+'\nArea: '+(f.get('area')||'-');
+  window.open('https://wa.me/'+waTo+'?text='+encodeURIComponent(t),'_blank')});
+
+/* ---------- reveal ---------- */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* ---------- scroll story ---------- */
+(function(){
+const NS='http://www.w3.org/2000/svg',$=id=>document.getElementById(id);
+const story=document.querySelector('.story'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),seg=(p,a,b)=>cl((p-a)/(b-a)),ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const lerpPts=(pts,p)=>{if(p<=pts[0][0])return pts[0][1];for(let i=1;i<pts.length;i++){if(p<=pts[i][0]){const[a,va]=pts[i-1],[b,vb]=pts[i];return va+(vb-va)*ease((p-a)/(b-a))}}return pts[pts.length-1][1]};
+
+/* roaches */
+const REG=[[70,300,520,545],[560,1180,520,545],[60,1190,610,840],[40,1200,868,892],[60,500,310,530],[760,980,320,530]];
+const R=[];const rg=$('roaches');
+for(let i=0;i<18;i++){const u=document.createElementNS(NS,'use');u.setAttribute('href','#roach');rg.appendChild(u);
+  const r=REG[i%REG.length];R.push({el:u,r,x:r[0]+Math.random()*(r[1]-r[0]),y:r[2]+Math.random()*(r[3]-r[2]),h:Math.random()*6.28,s:.75+Math.random()*.45,sp:.6+Math.random()*.8,o:0})}
+/* gel points */
+const GP=[[600,552],[700,552],[760,600],[470,600],[262,600],[1030,552],[1150,552],[1040,600],[60,866],[420,866],[880,866],[1190,866],[900,330],[300,330]];
+GP.forEach(([x,y])=>{const c=document.createElementNS(NS,'circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',0);$('gels').appendChild(c)});
+const gels=[...$('gels').children];
+/* checks */
+[[655,470],[1085,450],[350,720],[960,720]].forEach(([x,y])=>{const gg=document.createElementNS(NS,'g');gg.setAttribute('transform','translate('+x+' '+y+') scale(0)');
+  gg.innerHTML='<circle r="24" fill="#2BD67B"/><path d="M-10 0l7 7 13-14" stroke="#04110A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';$('checks').appendChild(gg)});
+const checks=[...$('checks').children];
+/* mist */
+const M=[];for(let i=0;i<22;i++){const c=document.createElementNS(NS,'circle');c.setAttribute('fill','url(#mistG)');$('mist').appendChild(c);M.push({el:c,k:Math.random(),a:(Math.random()-.5)*.9,d:40+Math.random()*120})}
+
+const ch=[...document.querySelectorAll('.ch')],rows=[...document.querySelectorAll('#rows li')],th=[...document.querySelectorAll('#thumbs div')];
+const T=[[0,1420],[.17,1432],[.33,1450],[.52,1480],[.68,1505],[.72,1880],[.85,1890],[1,1905]];
+const fmt=m=>{m=Math.round(m)%1440;let h=Math.floor(m/60),mi=m%60;const ap=h>=12?'PM':'AM';h=h%12||12;return h+':'+String(mi).padStart(2,'0')+' '+ap};
+const X=[[0,1330],[.2,1330],[.3,800],[.4,660],[.5,430],[.55,560],[.68,560],[.77,1320],[1,1320]];
+let run=1,p=0,last=-1,tx=1330,techA=0,spray=0,vis=0,flee=0,stageH=1,inView=true;
+
+function progress(){const r=story.getBoundingClientRect();const tot=story.offsetHeight-innerHeight;return tot>0?cl(-r.top/tot):0}
+function paint(){
+  const tg=progress();p=RM?tg:p+(tg-p)*.11;if(Math.abs(tg-p)<.0005)p=tg;if(p!==tg)requestAnimationFrame(paint);else run=0;if(Math.abs(p-last)<.0002)return;last=p;
+  /* chapters */
+  ch.forEach(c=>{const a=+c.dataset.a,b=+c.dataset.b,mid=(a+b)/2,w=(b-a)/2;
+    let o=1-cl((Math.abs(p-mid)-w*.62)/(w*.38));if(a===0&&p<mid)o=1;if(b>1&&p>mid)o=1;
+    const dy=(p-mid)/w*-28;c.style.opacity=o.toFixed(3);c.style.transform='translateY(calc(-50% + '+(o<1?dy:0).toFixed(1)+'px))';c.classList.toggle('on',o>.5)});
+  if(innerWidth<=820)ch.forEach(c=>{c.style.transform=c.style.transform.replace('-50% + ','0px + ')});
+  $('clk').textContent=fmt(lerpPts(T,p));$('jtime').textContent=fmt(lerpPts(T,p));
+  $('bar').style.width=(p*100)+'%';$('jprog').style.width=(seg(p,.17,.86)*100)+'%';
+  $('hint').style.opacity=1-seg(p,0,.04);
+  /* light + dawn */
+  const L=seg(p,.69,.8);$('dark').setAttribute('opacity',(.42*(1-L)).toFixed(3));$('cone').setAttribute('opacity',L.toFixed(3));
+  $('bulb').setAttribute('fill',L>.1?'#FFF3C9':'#556b5f');$('dawn').setAttribute('opacity',L.toFixed(3));$('moon').setAttribute('opacity',(.9*(1-L)).toFixed(3));
+  $('sun').setAttribute('opacity',L.toFixed(3));$('sun').setAttribute('cy',300-L*120);
+  /* door */
+  const dO=seg(p,.17,.21)*(1-seg(p,.26,.3))+seg(p,.74,.77)*(1-seg(p,.8,.83));
+  $('door').setAttribute('transform','translate(1226 0) scale('+(1-dO*.82).toFixed(3)+' 1) translate(-1226 0)');
+  $('knob').setAttribute('opacity',(1-dO).toFixed(2));$('doorway').setAttribute('opacity',(dO*.55*(1-L*.5)).toFixed(3));$('spill').setAttribute('opacity',(dO*(1-L)).toFixed(3));
+  /* technician */
+  tx=lerpPts(X,p);techA=seg(p,.18,.21)*(1-seg(p,.77,.8));
+  const walk=(p>.2&&p<.5)||(p>.5&&p<.55)||(p>.68&&p<.77)?1:0,sw=Math.sin(tx/16)*24*walk;
+  $('tech').setAttribute('opacity',techA.toFixed(3));$('tech').setAttribute('transform','translate('+tx.toFixed(1)+' 862)'+(p>.68?' scale(-1 1)':''));
+  $('legL').setAttribute('transform','rotate('+sw.toFixed(1)+' -14 -128)');$('legR').setAttribute('transform','rotate('+(-sw).toFixed(1)+' 14 -128)');
+  spray=seg(p,.33,.36)*(1-seg(p,.5,.53));
+  $('arm').setAttribute('transform','rotate('+(spray*-34).toFixed(1)+' -47 -240)');
+  /* flash (check-in selfie) */
+  $('flash').setAttribute('opacity',(Math.max(0,1-Math.abs(p-.22)/.012)*.7).toFixed(3));
+  /* roaches count + flee */
+  vis=seg(p,.015,.13)*18*(1-seg(p,.36,.5));flee=seg(p,.34,.5);
+  /* gels */
+  gels.forEach((c,i)=>{const s=seg(p,.36+i*.009,.37+i*.009);c.setAttribute('r',(s*5.5).toFixed(2))});
+  checks.forEach((c,i)=>{const s=seg(p,.79+i*.015,.82+i*.015);const b=s<1?s*1.15:1;const[x,y]=c.getAttribute('transform').match(/translate\(([^)]+)\)/)[1].split(' ');c.setAttribute('transform','translate('+x+' '+y+') scale('+b.toFixed(3)+')')});
+  /* job card */
+  rows.forEach(r=>r.classList.toggle('on',p>=+r.dataset.at));th.forEach(t=>t.classList.toggle('on',p>=+t.dataset.at));
+  const st=p<.36?['high','Infestation: High','High']:p<.7?['mid','Treating','Treating']:['ok','All clear','Clear'];
+  ['chip','chip2'].forEach((id,k)=>{const c=$(id);c.className='chip '+st[0];c.textContent=st[k?2:1]});
+  const on=rows.filter(r=>r.classList.contains('on'));
+  $('toastTxt').innerHTML=on.length?on[on.length-1].querySelector('span').innerHTML:'Kitchen closed, lights off';
+  if(RM)tick(0,true);
+}
+let prevT=0;
+function tick(t,once){
+  const dt=once?16:Math.min(48,t-prevT||16);prevT=t;
+  R.forEach((r,i)=>{const target=cl(vis-i);r.o+=(target-r.o)*(once?1:.12);
+    if(r.o<.01){r.el.setAttribute('opacity',0);return}
+    if(!RM){
+      const fast=1+flee*4;
+      if(flee>0){const toL=r.x<tx;r.h+=((toL?Math.PI:0)-r.h)*.05}else r.h+=(Math.random()-.5)*.35;
+      r.x+=Math.cos(r.h)*r.sp*fast*dt/16;r.y+=Math.sin(r.h)*r.sp*fast*dt/16*.6;
+      const[x1,x2,y1,y2]=r.r;if(r.x<x1||r.x>x2){r.h=Math.PI-r.h;r.x=cl(r.x,x1,x2)}if(r.y<y1||r.y>y2){r.h=-r.h;r.y=cl(r.y,y1,y2)}
+    }
+    r.el.setAttribute('opacity',r.o.toFixed(2));
+    r.el.setAttribute('transform','translate('+r.x.toFixed(1)+' '+r.y.toFixed(1)+') rotate('+(r.h*57.3).toFixed(0)+') scale('+r.s+')')});
+  /* mist from nozzle */
+  /* nozzle tip: local (-200,-150) rotated about the shoulder (-47,-240) by the arm angle */
+  const th=spray*-34*Math.PI/180,lx=-200+47,ly=-150+240;
+  const sx=tx-47+lx*Math.cos(th)-ly*Math.sin(th),sy=862-240+lx*Math.sin(th)+ly*Math.cos(th);
+  const dir=Math.atan2(sy-(862-240),sx-(tx-47));
+  M.forEach(m=>{if(spray<.02){m.el.setAttribute('r',0);return}
+    m.k=(m.k+(RM?0:dt/900))%1;const d=m.d*m.k+6,a=dir+m.a;
+    const px=sx+Math.cos(a)*d,py=sy+Math.sin(a)*d+30*m.k*m.k;
+    m.el.setAttribute('cx',px.toFixed(1));m.el.setAttribute('cy',py.toFixed(1));m.el.setAttribute('r',(8+28*m.k).toFixed(1));m.el.setAttribute('opacity',(spray*(1-m.k)).toFixed(2))});
+  if(!once&&inView)requestAnimationFrame(tick);
+}
+new IntersectionObserver(es=>{inView=es[0].isIntersecting;if(inView&&!RM)requestAnimationFrame(tick)}).observe(story);
+addEventListener('scroll',()=>{if(!run){run=1;requestAnimationFrame(paint)}},{passive:true});
+addEventListener('resize',()=>{last=-1;if(!run){run=1;paint()}});
+paint();if(!RM)requestAnimationFrame(tick);else tick(0,true);
+})();
+
+</script>
+</body>
+</html>
