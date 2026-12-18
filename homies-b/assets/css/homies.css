@@ -970,3 +970,14 @@ body.labels-on .shop-pin .lbl, .shop-pin.hover .lbl, .shop-pin.active .lbl { dis
   .dir-filters .search { min-width: 0; max-width: none; flex: 1 1 100%; }
   .dir-filters .chips { flex: 1 1 100%; overflow-x: auto; flex-wrap: nowrap; }
 }
+
+/* Mobile map: list becomes a scrollable bottom panel (about 45% of the screen) */
+@media (max-width: 767px) {
+  body.mobile-map-mode .atlas-map-stage { flex: 1 1 55%; }
+  body.mobile-map-mode .rail { flex: 0 0 45%; height: 45dvh; max-height: 45dvh; display: flex; flex-direction: column; min-height: 0; box-shadow: 0 -10px 24px -12px rgba(0,0,0,.25); position: relative; z-index: 5; }
+  body.mobile-map-mode .rail-head { padding: 8px 12px; }
+  body.mobile-map-mode .rail-head::before { content: ""; display: block; width: 40px; height: 4px; border-radius: 4px; background: currentColor; opacity: .25; margin: 0 auto 8px; }
+  body.mobile-map-mode .rail-search { min-height: 40px; }
+  body.mobile-map-mode .rail-feed { flex: 1 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y; padding-bottom: calc(16px + var(--safe-b)); }
+  body.mobile-map-mode .leaflet-control-attribution { font-size: 8px; }
+}
