@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5F1E8">
+  <script>try{if(localStorage.getItem("ustaad.paperTheme")==="dark"){document.documentElement.dataset.theme="dark";document.querySelector('meta[name="theme-color"]').content="#12110E"}}catch(e){}</script>
+  <title>USTAAD · उस्ताद — A BAXA STUDIO PRODUCT (baxa.in)</title>
+  <meta name="description" content="Apne area ke best barbers, transparent rate card, aur seedha WhatsApp pe chair booking — bina line mein lage.">
+  <meta property="og:title" content="USTAAD · उस्ताद — A BAXA STUDIO PRODUCT (baxa.in)">
+  <meta property="og:description" content="Apne area ke best barbers, transparent rate card, aur seedha WhatsApp pe chair booking — bina line mein lage.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f=zodiak@400,600,700,800&f=cabinet-grotesk@400,500,700,800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=Yatra+One&family=Baloo+Bhai+2:wght@700&family=Baloo+Da+2:wght@700&family=Baloo+Thambi+2:wght@700&family=Baloo+Tamma+2:wght@700&family=Baloo+Tammudu+2:wght@700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="assets/css/ustaad.css?v=1797598850">
+</head>
+<body class="map-page">
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="hm-plate intro-crest-art">
+      <img class="hm-seal" src="assets/img/wax-seal-1945.png" alt="">
+    </div>
+    <div class="intro-crest"><span>A BAXA STUDIO PRODUCT (baxa.in)</span></div>
+    <div class="intro-word">USTAAD</div>
+    <div class="intro-hi">उस्ताद · मुंबई</div>
+    <div class="intro-sub">Apne Area Ke Best Barbers · Transparent Rate Card</div>
+  </div>
+
+  <header class="hm-masthead map-top" id="masthead">
+    <div class="mast-left">
+      <a class="brand-lockup" href="./" aria-label="USTAAD · उस्ताद — A BAXA STUDIO PRODUCT (baxa.in)">
+        <span class="hm-plate hm-mast-seal" aria-hidden="true">
+          <img class="hm-seal" src="assets/img/wax-seal-1945.png" alt="">
+        </span>
+        <span class="brand-copy">
+          <small class="brand-est">A BAXA STUDIO PRODUCT (<span class="brand-domain">baxa.in</span>)</small>
+          <span class="brand-row"><b>USTAAD</b><span>· उस्ताद</span></span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="mast-nav" aria-label="Primary sections">
+      <a href="#dir" id="list-btn">Discover Saloons</a>
+      <a href="#atlas-section">India Atlas</a>
+      <a href="#list-dukaan-section">Apni Dukaan Jodo</a>
+    </nav>
+
+    <div class="right">
+      <div class="mast-radio-slot" id="mast-radio-slot"></div>
+      <span class="live-inline" title="Verified saloons across India">
+        <span class="live-dot"></span><span id="live-count">0</span>&nbsp;<span class="live-lbl">SALOONS</span>
+      </span>
+      <button class="mast-theme theme-btn" id="theme-btn" type="button"></button>
+      <button class="cta-join" id="join" type="button">+ List <span class="join-mid">Dukaan </span>Free</button>
+    </div>
+  </header>
+
+  <main class="flagship-main">
+    <section class="hm-hero" id="hero-section" aria-label="Discover verified neighbourhood barbers">
+      <div class="hm-hero-grid">
+        <div class="hm-hero-inner">
+          <div class="hm-hero-meta">
+            <span class="hero-stats"><span id="city-count">8</span> Cities · 20 Handpicked Saloons · Built in Mumbai (<a href="https://baxa.in" target="_blank" rel="noopener">baxa.in</a>)</span>
+          </div>
+
+          <h1 class="sr-only">Apne Shehar Ka Hajam</h1>
+          <div class="hm-calligraphy-wrap gsap-reveal">
+            <div class="hm-plate hm-calligraphy-plate line-inner">
+              <img class="hm-calligraphy" src="assets/img/hero-calligraphy.png" alt="Apne Shehar Ka Hajam">
+            </div>
+          </div>
+
+          <p class="hero-sub">Apne area ke best barbers, transparent rate card, aur seedha WhatsApp pe chair booking — bina line mein lage.</p>
+
+          <div class="hero-utility">
+            <div class="ledger-search-wrap">
+              <label class="ledger-search" aria-label="Search barber, gully, or city">
+                <svg class="s-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
+                <input id="hero-q" type="search" placeholder="Search barber, gully, or city…" autocomplete="off">
+              </label>
+              <button class="near-stamp-btn" id="near" type="button" title="Find barbers near my location" aria-label="Find barbers near me">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm8.94 3A8.99 8.99 0 0 0 13 3.06V1h-2v2.06A8.99 8.99 0 0 0 3.06 11H1v2h2.06A8.99 8.99 0 0 0 11 20.94V23h2v-2.06A8.99 8.99 0 0 0 20.94 13H23v-2h-2.06zM12 19a7 7 0 1 1 0-14 7 7 0 0 1 0 14z"/></svg>
+                <span>Near Me</span>
+              </button>
+            </div>
+
+            <div class="hero-filter-bar">
+              <div class="chips" id="hero-chips" role="toolbar" aria-label="Filter by city"></div>
+              <button class="verified-link" id="verified-toggle" type="button" aria-pressed="false" title="Filter BAXA Verified Saloons">
+                <span aria-hidden="true">★</span><span>BAXA Verified Ustaad</span>
+              </button>
+            </div>
+
+            <div class="verified-drawer" id="verified-drawer" hidden>
+              <span id="verified-desc"><strong>★ BAXA VERIFIED USTAAD</strong> — Saloons with verified rates, live timings &amp; instant WhatsApp booking.</span>
+              <button type="button" id="verified-clear">Show All</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hm-hero-spotlight" id="hero-mirror" aria-label="Featured Saloon Spotlight"></aside>
+      </div>
+    </section>
+
+    <section class="hm-ledger directory" id="dir" aria-label="Barbershop Discovery Grid">
+      <header class="dir-head">
+        <div class="dir-title">
+          <div>
+            <small class="dir-kicker">★ BAXA VERIFIED USTAAD · SALOON DIRECTORY</small>
+            <h2 class="gsap-reveal-head">Shehar Ke <em>Ustaad</em></h2>
+          </div>
+          <a class="dir-x" id="dir-x" href="#atlas-section" aria-label="Jump to India Atlas">India Atlas ↓</a>
+        </div>
+        <div id="dir-goal"></div>
+      </header>
+      <div class="dir-list" id="dir-list"></div>
+    </section>
+
+    <section class="atlas-section" id="atlas-section" aria-label="India Barber Atlas">
+      <button class="mob-map-back" id="mobile-map-back" type="button">← Back to Saloons</button>
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">THE INDIA ATLAS · TAP A CITY OR PIN</span>
+          <h2 class="gsap-reveal-head">Tap a city, <em>meet the hajam.</em></h2>
+        </div>
+        <div class="atlas-toolbar">
+          <div class="chips" id="chips" role="toolbar" aria-label="Jump to a city"></div>
+        </div>
+      </div>
+
+      <div class="india-atlas" id="india-atlas"></div>
+
+      <div class="atlas-table">
+        <aside class="rail" id="rail" aria-label="Barbershop Index" data-lenis-prevent>
+          <div class="rail-head">
+            <label class="search rail-search" aria-label="Filter barbershops">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
+              <input id="rail-q" type="search" placeholder="Filter barber, gully, or city…" autocomplete="off">
+            </label>
+          </div>
+          <div class="rail-feed" id="rail-list" aria-label="Numbered Barbershop Index" data-lenis-prevent></div>
+        </aside>
+
+        <div class="atlas-map-stage">
+          <div id="map" aria-label="Interactive map of USTAAD barbershops across India"></div>
+          <aside class="sheet" id="sheet" aria-live="polite" aria-hidden="true" data-lenis-prevent></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="hm-dukaan" id="list-dukaan-section" aria-label="Apni Dukaan Free Mein Jodo">
+      <div class="dukaan-grid">
+        <div class="dukaan-chair-col">
+          <div class="hm-plate dukaan-sketch-plate">
+            <img class="hm-sketch" src="assets/img/saloon-story-sketch.png" alt="Master barber standing beside vintage barber chair">
+          </div>
+        </div>
+        <div class="dukaan-copy-col">
+          <span class="dir-kicker">FOR SALOON OWNERS · A BAXA STUDIO PRODUCT (<span class="brand-domain">baxa.in</span>)</span>
+          <h2>Apni Dukaan Free Mein Jodo<br><em>(For Saloon Owners)</em></h2>
+          <p>Apne mohalle ke customers ko WhatsApp pe seedha booking aur rate card do. Put your shopfront signboard, hours, and Google Maps pin on USTAAD—free for early barbershops.</p>
+          <div class="dukaan-actions">
+            <button class="hm-btn hm-btn-crimson" id="dukaan-join-btn" type="button">+ List Your Dukaan Free</button>
+            <a class="hm-btn hm-btn-ghost" href="sales/">Field Team Login →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="hm-pass" id="pass-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Shop Grooming Pass" data-lenis-prevent></div>
+
+  <button class="mob-float-pill" id="mobile-map-pill" type="button" aria-pressed="false" hidden>
+    <span>View Interactive Map</span>
+  </button>
+
+  <footer class="flagship-foot">
+    <div class="foot-radio-slot" id="foot-radio-slot">
+      <div class="hm-vinyl radio-dock" id="radio-dock" aria-label="Saloon Radio">
+        <div id="music"></div>
+      </div>
+    </div>
+    <div class="foot-inner">
+      <div class="foot-brand">
+        <span class="hm-plate hm-foot-seal" aria-hidden="true">
+          <img class="hm-seal" src="assets/img/wax-seal-1945.png" alt="">
+        </span>
+        <div>
+          <strong>USTAAD · उस्ताद — A BAXA STUDIO PRODUCT (baxa.in)</strong>
+          <span>Designed &amp; Engineered by BAXA (baxa.in) — Websites &amp; Smart Systems for Indian Businesses · <a href="https://baxa.in" target="_blank" rel="noopener">Build a similar booking system for your business → baxa.in</a></span>
+        </div>
+      </div>
+      <div class="foot-grades">
+        <span><a href="sales/">Field Onboarding →</a></span>
+      </div>
+    </div>
+  <p style="margin:18px 0 0;font-size:12px;opacity:.6;letter-spacing:.02em;text-align:center">UI/UX Architecture &amp; Prototype by <a href="https://baxa.in" style="color:inherit">BAXA</a> · baxa.in</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="data/config.js?v=1797598850"></script>
+  <script src="data/shops.js?v=1797598850"></script>
+  <script src="assets/js/paths.js?v=1797598850"></script>
+  <script src="assets/js/common.js?v=1797598850"></script>
+  <script src="assets/js/map.js?v=1797598850"></script>
+  <script src="assets/js/atlas-mobile.js?v=1797598850"></script>
+  <script src="assets/js/radio-mobile.js?v=1797598850"></script>
+</body>
+</html>
