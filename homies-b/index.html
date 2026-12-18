@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F7F3EB">
+  <script>try{if(localStorage.getItem("homies.paperTheme")==="dark"){document.documentElement.dataset.theme="dark";document.querySelector('meta[name="theme-color"]').content="#0D1512"}}catch(e){}</script>
+  <title>HOMIES · House of Malhotra · The Bombay Barber Club &amp; India Atlas</title>
+  <meta name="description" content="Apne shehar ka barber dhoondo. Discover verified neighbourhood saloons across India — crafted by House of Malhotra, Est. 1945.">
+  <meta property="og:title" content="HOMIES · House of Malhotra · Barbershops of India">
+  <meta property="og:description" content="Come for the hajam, stay for some adda. Find and book a verified neighbourhood barber on WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..800;1,9..144,500..800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Yatra+One&family=Baloo+Bhai+2:wght@700&family=Baloo+Da+2:wght@700&family=Baloo+Thambi+2:wght@700&family=Baloo+Tamma+2:wght@700&family=Baloo+Tammudu+2:wght@700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="assets/css/homies.css">
+</head>
+<body class="map-page">
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="club-emblem">
+      <svg viewBox="0 0 88 56" aria-hidden="true">
+        <path d="M16 42L66 12c3-2 7 0 6 4l-6 9-44 21c-4 2-8-1-6-4z" fill="none" stroke="#C59B47" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M18 40L58 18" stroke="#B84A39" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M38 14c4-5 12-5 16 0l-3 10H41l-3-10z" fill="none" stroke="#C59B47" stroke-width="1.8"/>
+        <rect x="40" y="24" width="12" height="10" rx="3" fill="none" stroke="#1E4D3B" stroke-width="1.8"/>
+      </svg>
+    </div>
+    <div class="intro-crest"><span>HOUSE OF MALHOTRA · EST. 1945</span></div>
+    <div class="intro-word">HOMIES</div>
+    <div class="intro-hi">होमीज़ · हाजम क्लब</div>
+    <div class="intro-sub">Sandalwood · Steel · Neighbourhood Adda</div>
+  </div>
+
+  <!-- Airy Floating Header -->
+  <header class="map-top" id="masthead">
+    <div class="mast-left">
+      <a class="brand-lockup" href="./" aria-label="HOMIES by House of Malhotra">
+        <span class="hom-monogram" aria-hidden="true">
+          <svg viewBox="0 0 42 32">
+            <polygon points="21,2 40,16 21,30 2,16" fill="none" stroke="#C59B47" stroke-width="1.6"/>
+            <text x="21" y="19.5" text-anchor="middle" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="10" fill="currentColor">HoM</text>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <small class="brand-est">HOUSE OF MALHOTRA · EST. 1945</small>
+          <span class="brand-row"><b>HOMIES</b><span>होमीज़</span></span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="mast-nav" aria-label="Primary sections">
+      <a href="#hero-section">Grooming Club</a>
+      <a href="#atlas-section">India Atlas</a>
+      <a href="#dir" id="list-btn">Saare HOMIES</a>
+    </nav>
+
+    <div class="right">
+      <div class="mast-radio-slot" id="mast-radio-slot"></div>
+      <span class="live-inline" title="Verified saloons open across India">
+        <span class="live-dot"></span><span id="live-count">0</span>&nbsp;<span class="live-lbl">SALOONS</span>
+      </span>
+      <button class="mast-theme theme-btn" id="theme-btn" type="button"></button>
+      <button class="cta-join" id="join" type="button">+ List <span class="join-mid">Shop </span>Free</button>
+    </div>
+  </header>
+
+  <main class="flagship-main">
+    <!-- SECTION I: Asymmetric Split Hero (1440px) & Immediate Fluid Mobile Feed (375px) -->
+    <section class="hero-section" id="hero-section" aria-label="Discover verified neighbourhood barbers">
+      <div class="hero-grid">
+        <div class="hero-story">
+          <div class="hero-crest-line">
+            <svg class="club-crest-svg" viewBox="0 0 64 36" aria-hidden="true">
+              <path d="M8 28L44 7c2.5-1.5 5 0 4.5 3l-4 6.5-31 15c-3 1.5-6.5-1-5.5-3.5z" fill="none" stroke="#C59B47" stroke-width="1.6"/>
+              <path d="M47 6c3-3.5 9-3.5 12 0l-2 7H49l-2-7z" fill="#B84A39" opacity="0.88"/>
+              <rect x="49" y="13" width="8" height="8" rx="2.5" fill="none" stroke="#C59B47" stroke-width="1.5"/>
+            </svg>
+            <span class="hero-stats"><span id="city-count">8</span> Cities · 20 Verified Saloons · Est. 1945</span>
+          </div>
+
+          <h1>Apne shehar ka <em>barber</em> dhoondo.</h1>
+          <p class="hero-sub">Come for the hajam, stay for some adda — neighbourhood grooming clubs with instant WhatsApp chair booking.</p>
+
+          <!-- Fluid Pill Search with Embedded Near Me Brass Icon + Borderless City Strip -->
+          <div class="hero-utility">
+            <div class="pill-search-wrap">
+              <label class="pill-search" aria-label="Search barber, gully, or city">
+                <svg class="s-ic" viewBox="0 0 24 24"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
+                <input id="hero-q" type="search" placeholder="Search barber, gully, or city…" autocomplete="off">
+              </label>
+              <button class="near-icon-btn" id="near" type="button" title="Find barbers near my location" aria-label="Find barbers near me">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm8.94 3A8.99 8.99 0 0 0 13 3.06V1h-2v2.06A8.99 8.99 0 0 0 3.06 11H1v2h2.06A8.99 8.99 0 0 0 11 20.94V23h2v-2.06A8.99 8.99 0 0 0 20.94 13H23v-2h-2.06zM12 19a7 7 0 1 1 0-14 7 7 0 0 1 0 14z"/></svg>
+                <span>Near me</span>
+              </button>
+            </div>
+
+            <div class="hero-filter-bar">
+              <div class="chips" id="hero-chips" role="toolbar" aria-label="Filter by city"></div>
+              <button class="panama-pill" id="panama-toggle" type="button" aria-pressed="false" title="Highlight Panama Partner saloons">
+                <span aria-hidden="true">✦</span><span>Panama Partner</span>
+              </button>
+            </div>
+
+            <div class="panama-drawer" id="panama-drawer" hidden>
+              <span id="panama-desc"><strong>✦ PANAMA PARTNER CLUBS</strong> — Saloons carrying House of Malhotra rates, timings &amp; instant WhatsApp booking.</span>
+              <button type="button" id="panama-clear">Show All</button>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-emerald" href="#atlas-section">Explore India Atlas ↓</a>
+            <a class="btn btn-ghost" href="#dir">Browse All Saloons →</a>
+          </div>
+        </div>
+
+        <!-- Right Column (Desktop) & First Screen (375px Mobile): Layered Editorial Saloon Card -->
+        <div class="hero-mirror-col">
+          <div class="hero-mirror-card" id="hero-mirror" aria-label="Featured HOMIES Saloon"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Craft Divider -->
+    <div class="craft-divider" aria-hidden="true">
+      <span class="hair"></span>
+      <svg viewBox="0 0 64 24"><path d="M8 18L42 4l4 2-32 14z" fill="none" stroke="#C59B47" stroke-width="1.3"/><circle cx="52" cy="12" r="3" fill="#B84A39"/></svg>
+      <span class="hair"></span>
+    </div>
+
+    <!-- SECTION II: Vintage Paper India Barber Atlas (#atlas-section) -->
+    <section class="atlas-section" id="atlas-section" aria-label="India Barber Atlas">
+      <button class="mob-map-back" id="mobile-map-back" type="button">← Back to Saloons</button>
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">THE INDIA ATLAS · TAP A CITY OR PIN</span>
+          <h2>Tap a city, <em>meet the hajam.</em></h2>
+        </div>
+        <div class="atlas-toolbar">
+          <div class="chips" id="chips" role="toolbar" aria-label="Jump to a city"></div>
+        </div>
+      </div>
+
+      <div class="atlas-table">
+        <!-- Left Numbered Broadsheet Index (01..20) -->
+        <aside class="rail" id="rail" aria-label="Barbershop Index">
+          <div class="rail-head">
+            <label class="search rail-search" aria-label="Filter barbershops">
+              <svg viewBox="0 0 24 24"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
+              <input id="rail-q" type="search" placeholder="Filter barber, gully, or city…" autocomplete="off">
+            </label>
+          </div>
+          <div class="rail-feed" id="rail-list" aria-label="Numbered Barbershop Index"></div>
+        </aside>
+
+        <!-- Right Map Stage + Slide-over Dossier -->
+        <div class="atlas-map-stage">
+          <div id="map" aria-label="Interactive map of HOMIES barbershops across India"></div>
+          <aside class="sheet" id="sheet" aria-live="polite" aria-hidden="true"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION III: "Saare HOMIES" Full Editorial Gallery -->
+    <section class="directory" id="dir" aria-label="All HOMIES shops">
+      <header class="dir-head">
+        <div class="dir-title">
+          <div>
+            <small class="dir-kicker">HOUSE OF MALHOTRA · EST. 1945 · FULL CLUB DIRECTORY</small>
+            <h2>Saare <em>HOMIES</em></h2>
+          </div>
+          <a class="dir-x" id="dir-x" href="#atlas-section" aria-label="Back to India Atlas">↑ India Atlas</a>
+        </div>
+        <div id="dir-goal"></div>
+        <div class="dir-filters">
+          <label class="search"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg><input id="q" type="search" placeholder="Search shop, area or city" autocomplete="off"></label>
+          <div class="chips" id="dir-chips"></div>
+        </div>
+      </header>
+      <div class="dir-list" id="dir-list"></div>
+    </section>
+  </main>
+
+  <!-- Mobile-Only Floating Dark-Emerald Map / Saloons Pill (Airbnb-style centered bottom pill) -->
+  <button class="mob-float-pill" id="mobile-map-pill" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z"/></svg>
+    <span>View Interactive Map</span>
+  </button>
+
+  <footer class="flagship-foot">
+    <div class="foot-radio-slot" id="foot-radio-slot">
+      <div class="radio-dock" id="radio-dock" aria-label="Saloon Radio">
+        <div id="music"></div>
+      </div>
+    </div>
+    <div class="foot-inner">
+      <div class="foot-brand">
+        <span class="hom-monogram" aria-hidden="true">
+          <svg viewBox="0 0 42 32"><polygon points="21,2 40,16 21,30 2,16" fill="none" stroke="#C59B47" stroke-width="1.6"/><text x="21" y="19.5" text-anchor="middle" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="10" fill="#F7F3EB">HoM</text></svg>
+        </span>
+        <div>
+          <strong>HOMIES · HOUSE OF MALHOTRA · EST. 1945</strong>
+          <span>Come for the hajam, stay for some adda · <a href="sales/">Field Onboarding →</a></span>
+        </div>
+      </div>
+      <div class="foot-grades">
+        <span>SANDALWOOD · BRASS · NEIGHBOURHOOD CLUB</span>
+      </div>
+    </div>
+  <p style="margin:18px 0 0;font-size:12px;opacity:.6;letter-spacing:.02em;text-align:center">UI/UX Architecture &amp; Prototype by <a href="https://baxa.in" style="color:inherit">BAXA</a> · baxa.in</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="data/config.js"></script>
+  <script src="data/shops.js"></script>
+  <script src="assets/js/paths.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/map.js"></script>
+</body>
+</html>
