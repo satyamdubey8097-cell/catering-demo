@@ -1156,3 +1156,7 @@ body.labels-on .shop-pin .lbl, .shop-pin.hover .lbl, .shop-pin.active .lbl { dis
   .dock .btn, .dock .hm-btn { min-height: 48px; font-size: 10.5px; gap: 4px; padding: 0 8px; }
   .dock .dock-ic, .dock .dock-call, .dock .dock-dir { flex: 0 0 44px; width: 44px; padding: 0; }
 }
+
+/* night mode: calligraphy is transparent in the build; lift the ink so it reads on dark paper */
+html[data-theme="dark"] .hm-calligraphy { mix-blend-mode: normal; filter: brightness(1.12) saturate(1.1); }
+html[data-theme="dark"] .hm-calligraphy-plate { background: transparent !important; box-shadow: none !important; border-color: transparent !important; }
