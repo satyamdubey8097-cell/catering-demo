@@ -32,10 +32,10 @@
   --shadow: none;
   --shadow-lg: none;
 
-  --f-display: "Zodiak", Georgia, serif;
-  --f-body: "Cabinet Grotesk", system-ui, -apple-system, sans-serif;
+  --f-display: "Zodiak", "Fraunces", Georgia, serif;
+  --f-body: "Cabinet Grotesk", "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
   --f-mono: "Cabinet Grotesk", "JetBrains Mono", ui-monospace, monospace;
-  --f-num: "JetBrains Mono", "Cabinet Grotesk", monospace;
+  --f-num: "JetBrains Mono", "Cabinet Grotesk", "Bricolage Grotesque", monospace;
   --f-hi: "Noto Sans Devanagari", "Yatra One", sans-serif;
 
   --r: 0px;
