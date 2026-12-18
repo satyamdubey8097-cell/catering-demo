@@ -109,12 +109,6 @@
               <span id="panama-desc"><strong>✦ PANAMA PARTNER SALOONS</strong> — Verified saloons with detailed rates, timings &amp; instant WhatsApp booking.</span>
               <button type="button" id="panama-clear">Show All</button>
             </div>
-
-            <!-- Mobile-Only Segmented Switch (SALOONS / MAP) -->
-            <div class="mobile-seg" id="mobile-seg" role="tablist" aria-label="Mobile view mode">
-              <button type="button" role="tab" data-mob-view="saloons" aria-selected="true">SALOONS</button>
-              <button type="button" role="tab" data-mob-view="map" aria-selected="false">MAP</button>
-            </div>
           </div>
 
           <div class="hero-cta-row">
@@ -132,6 +126,7 @@
 
     <!-- SECTION II: Architectural Art-Deco Framed "India Barber Atlas" -->
     <section class="atlas-section" id="atlas-section" aria-label="India Barber Atlas">
+      <button class="mob-map-back" id="mobile-map-back" type="button">&larr; Back to Saloons</button>
       <div class="section-head">
         <div>
           <span class="section-kicker">SECTION II · INDIA BARBER ATLAS · PRINT EDITION</span>
@@ -186,6 +181,11 @@
       <div class="dir-list" id="dir-list"></div>
     </section>
   </main>
+
+  <button class="mob-float-pill" id="mobile-map-pill" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z"/></svg>
+    <span>VIEW INTERACTIVE MAP</span>
+  </button>
 
   <footer class="flagship-foot">
     <!-- Saloon Radio Dock (bottom:76px floating on desktop; cleanly tucked above footer links on 375px mobile) -->

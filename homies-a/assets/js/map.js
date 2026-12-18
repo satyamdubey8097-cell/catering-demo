@@ -133,7 +133,8 @@
   const panamaBtn = document.getElementById("panama-toggle");
   const panamaDrawer = document.getElementById("panama-drawer");
   const panamaClear = document.getElementById("panama-clear");
-  const mobileSeg = document.getElementById("mobile-seg");
+  const mobileMapPill = document.getElementById("mobile-map-pill");
+  const mobileMapBack = document.getElementById("mobile-map-back");
 
   const sortedCities = Object.entries(cities).sort((a, b) => b[1].length - a[1].length);
 
@@ -217,15 +218,12 @@
   function setMobileMode(mode) {
     const isMap = mode === "map";
     body.classList.toggle("mobile-map-mode", isMap);
-    mobileSeg?.querySelectorAll("[data-mob-view]").forEach((b) => {
-      b.setAttribute("aria-selected", String(b.dataset.mobView === mode));
-    });
+    mobileMapPill?.setAttribute("aria-pressed", String(isMap));
     if (isMap) setTimeout(() => map.invalidateSize(), 60);
+    else if (typeof closeSheet === "function") closeSheet();
   }
-  mobileSeg?.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-mob-view]");
-    if (b) setMobileMode(b.dataset.mobView);
-  });
+  mobileMapPill?.addEventListener("click", () => setMobileMode(body.classList.contains("mobile-map-mode") ? "saloons" : "map"));
+  mobileMapBack?.addEventListener("click", () => setMobileMode("saloons"));
 
   /* ---- Synced Filter Actions ---- */
   function syncCityPills() {

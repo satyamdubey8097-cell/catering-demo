@@ -961,3 +961,12 @@ body.labels-on .shop-pin .lbl, .shop-pin.hover .lbl, .shop-pin.active .lbl { dis
   .dock .btn svg { width: 14px; height: 14px; }
   .dock .dock-ic, .dock .dock-call, .dock .dock-dir { flex: 0 0 42px; width: 42px; padding: 0; }
 }
+
+/* Directory header: keep the goal bar and filters inside the phone screen */
+.dir-head { grid-template-columns: minmax(0, 1fr); }
+.dir-head > *, .dir-title > div, .dir-filters > * { min-width: 0; max-width: 100%; }
+@media (max-width: 600px) {
+  .dir-kicker { white-space: normal; line-height: 1.5; }
+  .dir-filters .search { min-width: 0; max-width: none; flex: 1 1 100%; }
+  .dir-filters .chips { flex: 1 1 100%; overflow-x: auto; flex-wrap: nowrap; }
+}
