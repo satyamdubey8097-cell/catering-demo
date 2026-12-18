@@ -1027,7 +1027,7 @@ body.labels-on .shop-pin .lbl, .shop-pin.hover .lbl, .shop-pin.active .lbl { dis
 /* ===== Phones: Saloon Radio as a floating vinyl disc (44px) that expands to a 240px pill ===== */
 .rd-x { display: none; }
 @keyframes rdSpin { to { transform: rotate(360deg); } }
-@media (max-width: 768px) {
+@media all {
   .radio-dock {
     position: fixed !important; right: 16px !important; bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important; left: auto !important; top: auto !important;
     z-index: 850 !important; margin: 0 !important; padding: 0 !important; box-sizing: border-box;
@@ -1046,3 +1046,6 @@ body.labels-on .shop-pin .lbl, .shop-pin.hover .lbl, .shop-pin.active .lbl { dis
   .radio-dock.rd-open .rd-x { display: grid; place-items: center; flex: none; width: 26px; height: 26px; border-radius: 50%; padding: 0;
     background: transparent; color: var(--muted); border: 1px solid var(--line); font-size: 11px; line-height: 1; }
 }
+
+@media (min-width: 769px) { .radio-dock { right: 24px !important; bottom: 24px !important; } .mast-radio-slot:empty { display: none; } }
+.mast-radio-slot { display: contents !important; }

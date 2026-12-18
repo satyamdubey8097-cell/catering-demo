@@ -23,7 +23,7 @@
   const syncRadioSlot = () => {
     if (!radioDock || !mastRadioSlot || !footRadioSlot) return;
     const slot = matchMedia("(min-width: 901px)").matches ? mastRadioSlot : footRadioSlot;
-    if (radioDock.parentElement !== slot) slot.appendChild(radioDock);
+    if (radioDock.parentElement !== document.body) document.body.appendChild(radioDock); // floats as a vinyl disc on every screen
   };
   syncRadioSlot();
   addEventListener("resize", syncRadioSlot, { passive: true });

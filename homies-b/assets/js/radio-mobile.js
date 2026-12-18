@@ -2,7 +2,7 @@
 (function () {
   const dock = document.getElementById("radio-dock");
   if (!dock) return;
-  const mq = matchMedia("(max-width: 768px)");
+  const mq = matchMedia("all");
   let timer = 0;
   const open = () => { dock.classList.add("rd-open"); };
   const close = () => { clearTimeout(timer); dock.classList.remove("rd-open"); };
