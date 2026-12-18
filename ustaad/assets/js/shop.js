@@ -50,7 +50,7 @@
     return `<div class="${d === today ? "today" : ""} ${v ? "" : "closed"}"><span class="d">${H.DAY_LABEL[d]}</span><span class="t">${e(H.fmtShifts(v))}</span></div>`;
   }).join("");
 
-  const bladeDivider = `<div class="blade-divider" aria-hidden="true"><span class="perf"></span><span class="hm-plate blade-seal"><img class="hm-seal" src="assets/img/wax-seal-1945.png" alt=""></span><span class="perf"></span></div>`;
+  const bladeDivider = `<div class="blade-divider" aria-hidden="true"><span class="perf"></span><span class="hm-plate blade-seal"><img class="hm-seal" src="assets/img/wax-seal-1945.webp" alt=""></span><span class="perf"></span></div>`;
 
   const more = H.shops.filter((m) => m.city === s.city && m.slug !== s.slug);
   app.innerHTML = `
@@ -105,7 +105,7 @@
     ${services ? `<div class="ratecard">
       <div class="rc-head">
         <div class="rc-crest-row">
-          <div class="hm-plate rc-crest-plate"><img class="hm-seal" src="assets/img/wax-seal-1945.png" alt=""></div>
+          <div class="hm-plate rc-crest-plate"><img class="hm-seal" src="assets/img/wax-seal-1945.webp" alt=""></div>
           <div>
             <span class="rc-est">★ BAXA VERIFIED USTAAD · ${e(s.city)}</span>
             <h4>रेट लिस्ट<small>PRINTED HERITAGE RATE CARD · TAP SERVICE TO BOOK</small></h4>

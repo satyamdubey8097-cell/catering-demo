@@ -27,10 +27,11 @@
   }
 
   const intro = document.getElementById("intro");
+  const isDemo = new URLSearchParams(location.search).get("demo") === "1";
   let seen = false; try { seen = sessionStorage.getItem("ustaad.intro"); sessionStorage.setItem("ustaad.intro", 1); } catch (_) {}
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const endIntro = () => { if (!intro?.isConnected) return; intro.classList.add("out"); body.classList.add("ready"); setTimeout(() => intro.remove(), 420); };
-  if (seen || reduce || location.hash) { intro?.remove(); body.classList.add("ready"); }
+  if (seen || reduce || location.hash || isDemo) { intro?.remove(); body.classList.add("ready"); }
   else { intro.addEventListener("click", endIntro); setTimeout(endIntro, 650); }
 
   const map = L.map("map", { zoomControl: true, attributionControl: true, worldCopyJump: true, minZoom: 4, scrollWheelZoom: false })
@@ -663,7 +664,7 @@
           </div>
           <div style="display:grid;gap:12px;justify-items:center;">
             <div class="hm-plate" style="width:68px;">
-              <img class="hm-seal" src="assets/img/wax-seal-1945.png" alt="">
+              <img class="hm-seal" src="assets/img/wax-seal-1945.webp" alt="">
             </div>
             <div class="hm-pass-media" style="width:100%;">
               ${H.heroMedia(s)}
@@ -780,7 +781,7 @@
     renderRail();
     renderDir();
   }
-  window.USTAAD_UI = { selectCity, shops, getCity: () => selectedCity, openPassDrawer };
+  window.USTAAD_UI = { selectCity, shops, getCity: () => selectedCity, openPassDrawer, openSheet, closeSheet, map };
 
   renderAll({ preferFirst: true });
   H.animateIn(dir);
@@ -788,7 +789,7 @@
 
   if (!reduce) {
     let lenis = null;
-    if (window.Lenis) {
+    if (window.Lenis && !isDemo) {
       lenis = new Lenis({ duration: 1.15, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
       if (window.gsap && window.ScrollTrigger) {
         lenis.on("scroll", ScrollTrigger.update);

@@ -358,7 +358,7 @@
   H.openJoin = (from) => {
     const cities = H.cities();
     H.modal(`
-      <div class="modal-chair-wrap" aria-hidden="true"><div class="hm-plate"><img class="hm-sketch" src="assets/img/saloon-story-sketch.png" alt=""></div></div>
+      <div class="modal-chair-wrap" aria-hidden="true"><div class="hm-plate"><img class="hm-sketch" src="assets/img/saloon-story-sketch.webp" alt=""></div></div>
       <div class="modal-head"><span class="free">FREE DUKAAN LISTING</span><h3>Apni dukaan ka page,<br><em>bilkul free.</em></h3>
       <p>Get your shop on the USTAAD directory with its own link to share with customers. A BAXA Studio showcase.</p></div>
       ${H.goalHTML()}
@@ -425,7 +425,7 @@
     const days = Array.from({ length: 7 }, (_, i) => IST_DAY(i)).filter((d) => !shop.hours || H.shifts(shop.hours[d.key]).length);
     const first = (shop.barber?.name || "").split(" ")[0];
     H.modal(`
-      <div class="receipt-crest-wrap" aria-hidden="true"><div class="hm-plate"><img class="hm-seal" src="assets/img/wax-seal-1945.png" alt=""></div></div>
+      <div class="receipt-crest-wrap" aria-hidden="true"><div class="hm-plate"><img class="hm-seal" src="assets/img/wax-seal-1945.webp" alt=""></div></div>
       <div class="receipt-top" aria-hidden="true"><span>PAKKI PARCHI · ${H.esc(H.serialCode(shop))}</span><span>BAXA STUDIO · MUMBAI</span></div>
       <div class="modal-head"><span class="free">CHAIR RECEIPT</span><h3>Chair book karo<br><em>${H.esc(shop.name)}</em></h3>
       <p>Pick a service and slot. Sent straight to ${first ? H.esc(first) : "the shop"} on WhatsApp for confirmation.</p></div>

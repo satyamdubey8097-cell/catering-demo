@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#F5F1E8">
-  <script>try{if(localStorage.getItem("ustaad.paperTheme")==="dark"){document.documentElement.dataset.theme="dark";document.querySelector('meta[name="theme-color"]').content="#12110E"}}catch(e){}</script>
+  <script>try{var dm=/[?&]demo=1(?:&|$)/.test(location.search);if(dm){document.documentElement.classList.add("demo-mode");document.documentElement.dataset.theme="light"}else if(localStorage.getItem("ustaad.paperTheme")==="dark"){document.documentElement.dataset.theme="dark";document.querySelector('meta[name="theme-color"]').content="#12110E"}}catch(e){}</script>
   <title>USTAAD · उस्ताद — A BAXA STUDIO PRODUCT (baxa.in)</title>
   <meta name="description" content="Apne area ke best barbers, transparent rate card, aur seedha WhatsApp pe chair booking — bina line mein lage.">
   <meta property="og:title" content="USTAAD · उस्ताद — A BAXA STUDIO PRODUCT (baxa.in)">
@@ -19,12 +19,12 @@
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f=zodiak@400,600,700,800&f=cabinet-grotesk@400,500,700,800&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=Yatra+One&family=Baloo+Bhai+2:wght@700&family=Baloo+Da+2:wght@700&family=Baloo+Thambi+2:wght@700&family=Baloo+Tamma+2:wght@700&family=Baloo+Tammudu+2:wght@700&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-  <link rel="stylesheet" href="assets/css/ustaad.css?v=1797598850">
+  <link rel="stylesheet" href="assets/css/ustaad.css?v=1797600845">
 </head>
 <body class="map-page">
   <div class="intro" id="intro" aria-hidden="true">
     <div class="hm-plate intro-crest-art">
-      <img class="hm-seal" src="assets/img/wax-seal-1945.png" alt="">
+      <img loading="lazy" decoding="async" class="hm-seal" src="assets/img/wax-seal-1945.webp" alt="">
     </div>
     <div class="intro-crest"><span>A BAXA STUDIO PRODUCT (baxa.in)</span></div>
     <div class="intro-word">USTAAD</div>
@@ -36,7 +36,7 @@
     <div class="mast-left">
       <a class="brand-lockup" href="./" aria-label="USTAAD · उस्ताद — A BAXA STUDIO PRODUCT (baxa.in)">
         <span class="hm-plate hm-mast-seal" aria-hidden="true">
-          <img class="hm-seal" src="assets/img/wax-seal-1945.png" alt="">
+          <img loading="lazy" decoding="async" class="hm-seal" src="assets/img/wax-seal-1945.webp" alt="">
         </span>
         <span class="brand-copy">
           <small class="brand-est">A BAXA STUDIO PRODUCT (<span class="brand-domain">baxa.in</span>)</small>
@@ -72,7 +72,7 @@
           <h1 class="sr-only">Apne Shehar Ka Hajam</h1>
           <div class="hm-calligraphy-wrap gsap-reveal">
             <div class="hm-plate hm-calligraphy-plate line-inner">
-              <img class="hm-calligraphy" src="assets/img/hero-calligraphy.png" alt="Apne Shehar Ka Hajam">
+              <img loading="lazy" decoding="async" class="hm-calligraphy" src="assets/img/hero-calligraphy.webp" alt="Apne Shehar Ka Hajam">
             </div>
           </div>
 
@@ -158,7 +158,7 @@
       <div class="dukaan-grid">
         <div class="dukaan-chair-col">
           <div class="hm-plate dukaan-sketch-plate">
-            <img class="hm-sketch" src="assets/img/saloon-story-sketch.png" alt="Master barber standing beside vintage barber chair">
+            <img loading="lazy" decoding="async" class="hm-sketch" src="assets/img/saloon-story-sketch.webp" alt="Master barber standing beside vintage barber chair">
           </div>
         </div>
         <div class="dukaan-copy-col">
@@ -167,7 +167,6 @@
           <p>Apne mohalle ke customers ko WhatsApp pe seedha booking aur rate card do. Put your shopfront signboard, hours, and Google Maps pin on USTAAD—free for early barbershops.</p>
           <div class="dukaan-actions">
             <button class="hm-btn hm-btn-crimson" id="dukaan-join-btn" type="button">+ List Your Dukaan Free</button>
-            <a class="hm-btn hm-btn-ghost" href="sales/">Field Team Login →</a>
           </div>
         </div>
       </div>
@@ -189,15 +188,12 @@
     <div class="foot-inner">
       <div class="foot-brand">
         <span class="hm-plate hm-foot-seal" aria-hidden="true">
-          <img class="hm-seal" src="assets/img/wax-seal-1945.png" alt="">
+          <img loading="lazy" decoding="async" class="hm-seal" src="assets/img/wax-seal-1945.webp" alt="">
         </span>
         <div>
           <strong>USTAAD · उस्ताद — A BAXA STUDIO PRODUCT (baxa.in)</strong>
           <span>Designed &amp; Engineered by BAXA (baxa.in) — Websites &amp; Smart Systems for Indian Businesses · <a href="https://baxa.in" target="_blank" rel="noopener">Build a similar booking system for your business → baxa.in</a></span>
         </div>
-      </div>
-      <div class="foot-grades">
-        <span><a href="sales/">Field Onboarding →</a></span>
       </div>
     </div>
   <p style="margin:18px 0 0;font-size:12px;opacity:.6;letter-spacing:.02em;text-align:center">UI/UX Architecture &amp; Prototype by <a href="https://baxa.in" style="color:inherit">BAXA</a> · baxa.in</p>
@@ -207,12 +203,13 @@
   <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="data/config.js?v=1797598850"></script>
-  <script src="data/shops.js?v=1797598850"></script>
-  <script src="assets/js/paths.js?v=1797598850"></script>
-  <script src="assets/js/common.js?v=1797598850"></script>
-  <script src="assets/js/map.js?v=1797598850"></script>
-  <script src="assets/js/atlas-mobile.js?v=1797598850"></script>
-  <script src="assets/js/radio-mobile.js?v=1797598850"></script>
+  <script src="data/config.js?v=1797600845"></script>
+  <script src="data/shops.js?v=1797600845"></script>
+  <script src="assets/js/paths.js?v=1797600845"></script>
+  <script src="assets/js/common.js?v=1797600845"></script>
+  <script src="assets/js/map.js?v=1797600845"></script>
+  <script src="assets/js/atlas-mobile.js?v=1797600845"></script>
+  <script src="assets/js/radio-mobile.js?v=1797600845"></script>
+  <script src="assets/js/demo.js?v=1797600845"></script>
 </body>
 </html>
