@@ -174,7 +174,11 @@
       .concat(sortedCities.map(([c, l]) => `<button class="chip" data-city="${H.esc(c)}" aria-pressed="false">${H.esc(c)} <small>${l.length}</small></button>`)).join("");
   }
 
-  function filteredShops() {
+  let userAt = null;
+  const km = (s) => { const r = Math.PI / 180, a = Math.sin((s.lat - userAt.lat) * r / 2) ** 2 + Math.cos(userAt.lat * r) * Math.cos(s.lat * r) * Math.sin((s.lng - userAt.lng) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(a)); };
+  const kmText = (d) => (d < 10 ? d.toFixed(1) : Math.round(d).toLocaleString("en-IN")) + " km away";
+  function filteredShops() { const out = filteredShops0(); return userAt ? out.map((s) => ({ s, d: km(s) })).sort((a, b) => a.d - b.d).map((x) => x.s) : out; }
+  function filteredShops0() {
     const t = norm(searchTerm.trim());
     return shops.filter((s) => {
       if (selectedCity && s.city !== selectedCity) return false;
@@ -238,6 +242,7 @@
   /* ---- Mobile Full-Screen Map Overlay & Floating Pill ---- */
   const mobileMapBack = document.getElementById("mobile-map-back");
   function setMobileMode(mode) {
+    if (mode === "map" && matchMedia("(max-width: 767px)").matches) { document.getElementById("atlas-section")?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
     const isMap = mode === "map";
     body.classList.toggle("mobile-map-mode", isMap);
     if (mobileMapPill) {
@@ -270,6 +275,7 @@
     selectedCity = selectedCity === city && city !== "" ? "" : (city || "");
     syncCityPills();
     renderAll({ preferFirst: true });
+    if (!map.getSize().x) return;
 
     if (!selectedCity) {
       if (home && focusMap) map.flyToBounds(home, { maxZoom: 5, duration: 0.9, ...stagePadding() });
@@ -331,10 +337,12 @@
           meMarker?.remove();
           meMarker = L.circleMarker(here, { radius: 8, color: "#FCFBF7", weight: 2.5, fillColor: "#1E4D3B", fillOpacity: 1 }).addTo(map);
           const nearest = shops.map((s) => ({ s, d: here.distanceTo([s.lat, s.lng]) })).sort((a, b) => a.d - b.d);
+          userAt = { lat: pos.coords.latitude, lng: pos.coords.longitude }; renderAll({ preferFirst: true });
           if (nearest[0]) renderHeroMirror(nearest[0].s);
           const b = L.latLngBounds([here, ...nearest.slice(0, 5).filter((n) => n.d < 25000).map((n) => [n.s.lat, n.s.lng])]);
           if (b.getNorthEast().equals(b.getSouthWest())) map.flyTo(here, 14);
           else map.flyToBounds(b, { maxZoom: 15, ...stagePadding() });
+          if (matchMedia("(max-width: 767px)").matches) { document.getElementById("dir")?.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
           if (!isDesktop()) setMobileMode("map");
           else document.getElementById("atlas-section")?.scrollIntoView({ behavior: "smooth", block: "start" });
         },
@@ -464,6 +472,7 @@
           <div class="where">${H.esc(s.area)}, ${H.esc(s.city)}${s.barber?.name ? ` · ${H.esc(s.barber.name)}` : ""}</div>
           ${st ? `<div class="status"><span class="live-dot ${st.open ? "" : "off"}"></span>${H.esc(st.label)}</div>` : `<div class="status"><span class="live-dot"></span>Verified saloon</div>`}
           ${previewSvcs.length ? `<ul class="card-rates">${previewSvcs.map((x) => `<li><span>${H.esc(x.name)}</span><i class="dots" aria-hidden="true"></i><b>${H.esc(H.priceText(x.price))}</b></li>`).join("")}</ul>` : ""}
+          ${userAt ? `<div class="km-row"><span class="km-badge">${kmText(km(s))}</span><a class="km-dir" href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lng}" target="_blank" rel="noopener">Directions ↗</a></div>` : ""}
           <div class="card-actions">
             <button class="mini book" data-book="${H.esc(s.slug)}">Book Chair</button>
             <a class="mini" href="${H.telHref(s)}" aria-label="Call ${H.esc(s.name)}">${ic.call}</a>
@@ -504,6 +513,7 @@
     renderRail();
     renderDir();
   }
+  window.HOMIES_UI = { selectCity, shops, getCity: () => selectedCity };
 
   /* ---- Initial Paint ---- */
   renderAll({ preferFirst: true });
