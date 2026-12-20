@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bhumi | Restaurant, Mumbai</title>
+<meta name="description" content="Bhumi restaurant, Mumbai. Tandoor, biryani, thalis and more. Order on WhatsApp or book a table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16110c; --ink2:#1f1811; --ink3:#2a2017; --cream:#f6eddc; --cream2:#e9dcc3; --mute:#b6a68b; --mute2:#8a7a62;
+  --gold:#d8a446; --gold2:#f0c46a; --clay:#c4572e; --leaf:#3f8a4a; --red:#b7372a; --line:rgba(246,237,220,.14);
+  --serif:'Fraunces',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --r:18px; --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--max),100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5.4vw,72px)}
+h2 em,h1 em{font-style:italic;color:var(--gold2)}
+.lede{color:var(--cream2);font-size:18px;max-width:52ch}
+.small{font-size:14px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:99px;font-weight:600;font-size:15px;transition:transform .25s ease,opacity .25s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.ghost{border:1px solid rgba(246,237,220,.4);color:var(--cream)}
+.btn svg{width:18px;height:18px}
+section{position:relative}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:transform .3s ease}
+.nav .in{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav::before{content:"";position:absolute;inset:0;background:rgba(22,17,12,.82);backdrop-filter:blur(14px);opacity:0;transition:opacity .3s ease}
+.nav.solid::before{opacity:1}
+.nav .in{position:relative}
+.logo{font-family:var(--serif);font-size:30px;font-style:italic;letter-spacing:.01em}
+.logo b{font-weight:400;color:var(--gold2)}
+.links{display:flex;gap:30px;font-size:15px;color:var(--cream2)}
+.links a:hover{color:var(--gold2)}
+.nav .btn{padding:11px 20px}
+@media (max-width:860px){.links{display:none}}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:end;overflow:hidden}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .poster{animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.12)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,17,12,.55) 0%,rgba(22,17,12,.15) 35%,rgba(22,17,12,.85) 78%,var(--ink) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:9vh}
+.hero h1{font-size:clamp(56px,9.4vw,138px);max-width:11ch}
+.hero .lede{margin:22px 0 34px;font-size:19px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:34px;margin-top:54px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--cream2)}
+.hero .facts b{display:block;font-family:var(--serif);font-size:24px;font-weight:400;color:var(--cream)}
+
+/* marquee */
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--ink2)}
+.marq .tr{display:flex;gap:56px;width:max-content;animation:mq 40s linear infinite;font-family:var(--serif);font-style:italic;font-size:30px;color:var(--cream2)}
+.marq .tr span::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-left:56px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* signature */
+.sig{padding:130px 0 110px}
+.sig .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.dish{position:relative;border-radius:var(--r);overflow:hidden;min-height:440px;grid-column:span 4;isolation:isolate}
+.dish.w{grid-column:span 8}
+.dish img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s ease;z-index:-2}
+.dish:hover img{transform:scale(1.06)}
+.dish::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(22,17,12,.92));z-index:-1}
+.dish .t{position:absolute;left:26px;right:26px;bottom:24px;display:flex;justify-content:space-between;align-items:end;gap:14px}
+.dish h3{font-size:34px}
+.dish p{font-size:14px;color:var(--cream2);margin-top:6px;max-width:34ch}
+.dish .pr{font-family:var(--serif);font-size:26px;color:var(--gold2);white-space:nowrap}
+.mk{display:inline-grid;place-items:center;width:16px;height:16px;border:1.5px solid var(--leaf);border-radius:3px;margin-right:8px;vertical-align:1px}
+.mk::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--leaf)}
+.mk.nv{border-color:var(--red)}.mk.nv::after{background:var(--red);border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
+@media (max-width:900px){.dish,.dish.w{grid-column:span 12;min-height:380px}}
+
+/* tandoor */
+.tan{padding:110px 0;background:radial-gradient(ellipse at 20% 50%,rgba(196,87,46,.22),transparent 60%),var(--ink2)}
+.tan .g{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.tan .vid{position:relative;border-radius:240px 240px var(--r) var(--r);overflow:hidden;aspect-ratio:9/13;max-width:440px;box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.tan .vid video{width:100%;height:100%;object-fit:cover}
+.tan .vid::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 120px rgba(196,87,46,.35)}
+.tan ul{list-style:none;margin-top:34px;display:grid;gap:0}
+.tan li{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px dashed var(--line);font-size:17px}
+.tan li span:last-child{font-family:var(--serif);color:var(--gold2);font-size:20px}
+@media (max-width:900px){.tan .g{grid-template-columns:1fr;gap:44px}.tan .vid{margin-inline:auto;width:100%}}
+
+/* menu */
+.menu{padding:130px 0}
+.menu .bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center;margin:44px 0 30px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{padding:10px 18px;border-radius:99px;border:1px solid var(--line);font-size:14.5px;color:var(--cream2);transition:transform .2s ease}
+.tabs button[aria-pressed=true]{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.vegt{display:flex;align-items:center;gap:10px;font-size:14.5px;color:var(--cream2)}
+.sw{width:46px;height:26px;border-radius:99px;background:var(--ink3);border:1px solid var(--line);position:relative}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--mute2);transition:transform .25s ease}
+.vegt[aria-pressed=true] .sw{background:var(--leaf)}
+.vegt[aria-pressed=true] .sw::after{transform:translateX(20px);background:#fff}
+.mlist{display:grid;grid-template-columns:1fr 1fr;gap:6px 56px}
+.it{display:grid;grid-template-columns:76px 1fr auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.it .ph{width:76px;height:76px;border-radius:14px;object-fit:cover;background:var(--ink3)}
+.it h4{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.15}
+.it p{font-size:13.5px;color:var(--mute);margin-top:3px}
+.it .r{text-align:right}
+.it .pr{font-family:var(--serif);font-size:20px;color:var(--gold2)}
+.add{margin-top:6px;padding:6px 14px;border-radius:99px;border:1px solid var(--gold);color:var(--gold2);font-size:13px;font-weight:600}
+.add.on{background:var(--gold);color:var(--ink)}
+@media (max-width:900px){.mlist{grid-template-columns:1fr}}
+
+/* ambience */
+.amb{padding:40px 0 130px}
+.amb .g{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:50px}
+.amb .g img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}
+.amb .g img:first-child{grid-row:span 2}
+@media (max-width:800px){.amb .g{grid-template-columns:1fr 1fr;grid-template-rows:220px 220px 220px}.amb .g img:first-child{grid-column:span 2;grid-row:auto}}
+
+/* book */
+.book{padding:120px 0;background:linear-gradient(135deg,var(--ink3),var(--ink2))}
+.book .g{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+form.bk{background:var(--ink);border:1px solid var(--line);border-radius:24px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form.bk label{display:grid;gap:7px;font-size:13.5px;color:var(--mute)}
+form.bk .full{grid-column:span 2}
+form.bk input,form.bk select{background:var(--ink2);border:1px solid var(--line);border-radius:12px;padding:14px;color:var(--cream);font:inherit;font-size:15px;color-scheme:dark}
+form.bk .btn{justify-content:center}
+.seats{display:flex;gap:8px;flex-wrap:wrap}
+.seats button{padding:10px 16px;border-radius:12px;border:1px solid var(--line);font-size:14px}
+.seats button[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+@media (max-width:900px){.book .g{grid-template-columns:1fr;gap:40px}form.bk{grid-template-columns:1fr;padding:24px}form.bk .full{grid-column:auto}}
+
+/* visit */
+.visit{padding:120px 0 90px}
+.visit .g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.vc{border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.vc h3{font-size:28px;margin-bottom:12px}
+.vc p{color:var(--cream2);font-size:15px}
+.vc .row{display:flex;justify-content:space-between;padding:6px 0;font-size:15px;color:var(--cream2)}
+@media (max-width:900px){.visit .g{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:34px 0 120px;font-size:13.5px;color:var(--mute2)}
+footer .in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--mute)}
+
+/* cart */
+.cart{position:fixed;left:50%;bottom:22px;z-index:60;transform:translate(-50%,140%);transition:transform .4s cubic-bezier(.2,.8,.2,1);display:flex;align-items:center;gap:18px;background:var(--cream);color:var(--ink);padding:10px 10px 10px 24px;border-radius:99px;box-shadow:0 20px 50px rgba(0,0,0,.5);font-weight:600;white-space:nowrap}
+.cart.on{transform:translate(-50%,0)}
+.cart .btn{background:var(--ink);color:var(--cream);padding:12px 20px}
+.sheet{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(10,8,5,.7);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s ease}
+.sheet.on{opacity:1;pointer-events:auto}
+.sheet .box{background:var(--cream);color:var(--ink);border-radius:24px;padding:30px;width:min(460px,100%);max-height:88vh;overflow:auto;transform:translateY(20px);transition:transform .3s ease}
+.sheet.on .box{transform:none}
+.sheet h3{font-size:30px;margin-bottom:6px}
+.sheet pre{white-space:pre-wrap;font:14px/1.6 var(--sans);background:#efe4cf;border-radius:14px;padding:16px;margin:16px 0}
+.sheet .note{font-size:13px;color:#6d5d45;margin-bottom:16px}
+.sheet .btn.gold{background:#1f8b4c;color:#fff;width:100%;justify-content:center}
+.sheet .x{position:absolute;top:0;right:0}
+.sheet .cl{display:block;margin:12px auto 0;font-size:14px;color:#6d5d45;text-decoration:underline}
+
+/* baxa plan */
+.plan{background:#f6eddc;color:#16110c;padding:110px 0}
+.plan h2{color:#16110c}.plan h2 em{color:var(--clay)}
+.plan .lede{color:#4a3d2c}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:44px 0 60px}
+.feat div{background:#fff;border-radius:16px;padding:22px;border:1px solid #e6d8bd}
+.feat b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:6px}
+.feat p{font-size:14px;color:#5b4c37}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tier{background:#fff;border:1px solid #e6d8bd;border-radius:22px;padding:30px;display:flex;flex-direction:column}
+.tier.rec{background:#16110c;color:#f6eddc;border-color:#16110c;transform:translateY(-10px);box-shadow:0 30px 60px rgba(22,17,12,.25)}
+.tier .tag{align-self:flex-start;font-size:12.5px;font-weight:700;background:var(--gold);color:#16110c;border-radius:99px;padding:4px 12px;margin-bottom:14px}
+.tier h3{font-size:30px}
+.tier .amt{font-family:var(--serif);font-size:46px;margin:16px 0 2px}
+.tier .mo{font-size:14.5px;opacity:.75}
+.tier ul{list-style:none;margin:22px 0 26px;display:grid;gap:10px;font-size:14.5px}
+.tier li{padding-left:24px;position:relative}
+.tier li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:7px;border-left:2px solid var(--leaf);border-bottom:2px solid var(--leaf);transform:rotate(-45deg)}
+.tier.rec li::before{border-color:var(--gold2)}
+.tier .btn{margin-top:auto;justify-content:center;background:#16110c;color:#f6eddc}
+.tier.rec .btn{background:var(--gold);color:#16110c}
+.plan .fine{margin-top:30px;font-size:13.5px;color:#6d5d45}
+@media (max-width:980px){.feat{grid-template-columns:1fr 1fr}.tiers{grid-template-columns:1fr}.tier.rec{transform:none}}
+
+/* reveal (content stays visible without JS) */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap in">
+    <a href="#top" class="logo">Bhu<b>mi</b></a>
+    <nav class="links"><a href="#signature">Signature</a><a href="#tandoor">Tandoor</a><a href="#menu">Menu</a><a href="#book">Book a table</a><a href="#visit">Visit</a></nav>
+    <a href="#menu" class="btn gold">Order now</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="poster" src="https://images.pexels.com/photos/29148133/pexels-photo-29148133.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="">
+  <video autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="https://images.pexels.com/photos/29148133/pexels-photo-29148133.jpeg?auto=compress&cs=tinysrgb&w=1600">
+    <source src="https://videos.pexels.com/video-files/40342174/17234159_1280_720_30fps.mp4" type="video/mp4">
+  </video>
+  <div class="wrap">
+    <h1 class="rv">Mitti ki khushboo, <em>thali mein.</em></h1>
+    <p class="lede rv">Slow-cooked dals, smoky tandoor and dum biryani, made fresh every day in the heart of Mumbai.</p>
+    <div class="cta rv">
+      <a href="#menu" class="btn gold">Order on WhatsApp</a>
+      <a href="#book" class="btn ghost">Book a table</a>
+    </div>
+    <div class="facts rv">
+      <div><b>12 PM to 11:30 PM</b>Open all week</div>
+      <div><b>Dine in, takeaway</b>and home delivery</div>
+      <div><b>Veg and non-veg</b>clearly marked on the menu</div>
+    </div>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div class="tr">
+  <span>Dal Makhani</span><span>Paneer Tikka</span><span>Dum Biryani</span><span>Butter Chicken</span><span>Tandoori Roti</span><span>Chole Puri</span><span>Royal Thali</span><span>Gulab Jamun</span>
+  <span>Dal Makhani</span><span>Paneer Tikka</span><span>Dum Biryani</span><span>Butter Chicken</span><span>Tandoori Roti</span><span>Chole Puri</span><span>Royal Thali</span><span>Gulab Jamun</span>
+</div></div>
+
+<section class="sig" id="signature">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="rv">The plates people <em>come back for</em></h2>
+      <p class="lede rv">Our signature dishes, cooked the slow way. Tap any dish in the menu to add it to your order.</p>
+    </div>
+    <div class="cards">
+      <article class="dish w rv"><img loading="lazy" src="https://images.pexels.com/photos/28674557/pexels-photo-28674557.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Dal makhani in a brass pan"><div class="t"><div><h3><span class="mk"></span>Bhumi Dal Makhani</h3><p>Black urad simmered overnight on the tandoor, finished with white butter.</p></div><span class="pr">₹329</span></div></article>
+      <article class="dish rv"><img loading="lazy" src="https://images.pexels.com/photos/3928854/pexels-photo-3928854.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Paneer tikka skewers"><div class="t"><div><h3><span class="mk"></span>Paneer Tikka</h3><p>Hung-curd marinade, charred in the clay oven.</p></div><span class="pr">₹299</span></div></article>
+      <article class="dish rv"><img loading="lazy" src="https://images.pexels.com/photos/28674660/pexels-photo-28674660.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Chicken biryani"><div class="t"><div><h3><span class="mk nv"></span>Dum Biryani</h3><p>Sealed and slow-cooked, served with salan and raita.</p></div><span class="pr">₹389</span></div></article>
+      <article class="dish w rv"><img loading="lazy" src="https://images.pexels.com/photos/39977161/pexels-photo-39977161.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Thali on a brass plate"><div class="t"><div><h3><span class="mk"></span>The Bhumi Royal Thali</h3><p>Two sabzis, dal, paneer, rice, three breads, salad, sweet. Unlimited at lunch.</p></div><span class="pr">₹399</span></div></article>
+    </div>
+    <p class="small" style="margin-top:18px">Sample menu and prices for this demo.</p>
+  </div>
+</section>
+
+<section class="tan" id="tandoor">
+  <div class="wrap g">
+    <div class="vid rv"><video autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="https://images.pexels.com/photos/33430556/pexels-photo-33430556.jpeg?auto=compress&cs=tinysrgb&w=800"><source src="https://videos.pexels.com/video-files/34418812/14580910_540_960_24fps.mp4" type="video/mp4"></video></div>
+    <div>
+      <h2 class="rv">Straight from <em>the clay oven</em></h2>
+      <p class="lede rv" style="margin-top:20px">Our tandoor burns from noon to midnight. Kebabs, tikkas and breads go in only when you order, so everything reaches you smoky and hot.</p>
+      <ul class="rv">
+        <li><span><span class="mk"></span>Tandoori Roti, butter or plain</span><span>₹35</span></li>
+        <li><span><span class="mk"></span>Garlic Naan</span><span>₹79</span></li>
+        <li><span><span class="mk"></span>Malai Soya Chaap</span><span>₹279</span></li>
+        <li><span><span class="mk nv"></span>Chicken Tikka</span><span>₹349</span></li>
+        <li><span><span class="mk nv"></span>Seekh Kebab</span><span>₹369</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2 class="rv">The <em>menu</em></h2>
+    <p class="lede rv" style="margin-top:16px">Add dishes and send your order on WhatsApp in one tap. No app, no sign-up.</p>
+    <div class="bar">
+      <div class="tabs" id="tabs" role="group" aria-label="Menu sections"></div>
+      <button class="vegt" id="veg" aria-pressed="false"><span class="sw"></span>Veg only</button>
+    </div>
+    <div class="mlist" id="mlist"></div>
+    <p class="small" style="margin-top:22px">Sample menu and prices for this demo.</p>
+  </div>
+</section>
+
+<section class="amb">
+  <div class="wrap">
+    <h2 class="rv">Come for dinner, <em>stay for dessert</em></h2>
+    <div class="g rv">
+      <img loading="lazy" src="https://images.pexels.com/photos/38349089/pexels-photo-38349089.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Restaurant dining room with chandeliers">
+      <img loading="lazy" src="https://images.pexels.com/photos/19447626/pexels-photo-19447626.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Warm dining area with wooden chairs">
+      <img loading="lazy" src="https://images.pexels.com/photos/37219215/pexels-photo-37219215.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Indian sweets by candlelight">
+      <img loading="lazy" src="https://images.pexels.com/photos/41281810/pexels-photo-41281810.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Traditional decor and wall art">
+      <img loading="lazy" src="https://images.pexels.com/photos/8818660/pexels-photo-8818660.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Friends sharing an Indian dinner">
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap g">
+    <div>
+      <h2 class="rv">Your table, <em>kept ready</em></h2>
+      <p class="lede rv" style="margin-top:20px">Birthdays, family lunches, office dinners. Pick a time and we confirm on WhatsApp within minutes.</p>
+    </div>
+    <form class="bk rv" id="bk">
+      <label>Your name<input name="n" required placeholder="Name"></label>
+      <label>Phone<input name="p" required inputmode="tel" placeholder="10-digit mobile"></label>
+      <label>Date<input name="d" type="date" required></label>
+      <label>Time<select name="t"><option>12:30 PM</option><option>1:30 PM</option><option>2:30 PM</option><option>7:30 PM</option><option selected>8:30 PM</option><option>9:30 PM</option><option>10:30 PM</option></select></label>
+      <div class="full"><span class="small">Guests</span><div class="seats" id="seats" style="margin-top:7px"></div></div>
+      <label class="full">Occasion (optional)<input name="o" placeholder="Birthday, anniversary, office party"></label>
+      <button class="btn gold full" type="submit">Request my table</button>
+    </form>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <h2 class="rv">Find <em>us</em></h2>
+    <div class="g">
+      <div class="vc rv"><h3>Timings</h3><div class="row"><span>Lunch</span><span>12 PM to 3:30 PM</span></div><div class="row"><span>Dinner</span><span>7 PM to 11:30 PM</span></div><div class="row"><span>Open</span><span>All 7 days</span></div></div>
+      <div class="vc rv"><h3>Address</h3><p>Your full address and Google Maps pin go here, with one tap for directions.</p></div>
+      <div class="vc rv"><h3>Reviews</h3><p>Your real Google rating and reviews show here, with a button that asks happy guests to leave one.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap in"><span>Bhumi Restaurant, Mumbai</span><span>Website by <a href="https://baxa.in" target="_blank" rel="noopener">BAXA</a></span></div></footer>
+
+<section class="plan" id="plan">
+  <div class="wrap">
+    <h2>For the Bhumi team: <em>what you get</em></h2>
+    <p class="lede" style="margin-top:18px">This is a demo built for you. Your photos, your menu and your prices go in, and it goes live on your own domain.</p>
+    <div class="feat">
+      <div><b>WhatsApp orders</b><p>Guests pick dishes, the order lands on your WhatsApp with items and total. No Zomato commission on these.</p></div>
+      <div><b>Table booking</b><p>Bookings come to WhatsApp with date, time and guests. Confirm with one reply.</p></div>
+      <div><b>QR menu on tables</b><p>Each table gets a QR. Change a price once and every QR shows it.</p></div>
+      <div><b>Found on Google</b><p>Set up so people searching "restaurant near me" in your area find you.</p></div>
+    </div>
+    <div class="tiers">
+      <div class="tier"><h3>Website</h3><div class="amt">₹10,000</div><div class="mo">one time, then ₹1,500 a month</div>
+        <ul><li>Full website like this one</li><li>Menu with photos and veg filter</li><li>WhatsApp and call buttons</li><li>Google Maps and timings</li><li>Domain, hosting and updates</li></ul>
+        <a class="btn" href="https://wa.me/919967672640?text=Hi%2C%20Bhumi%20ke%20liye%20Website%20plan%20ke%20baare%20mein%20baat%20karni%20hai" target="_blank" rel="noopener">Choose Website</a></div>
+      <div class="tier rec"><span class="tag">Recommended</span><h3>Website + Orders</h3><div class="amt">₹18,000</div><div class="mo">one time, then ₹2,000 a month</div>
+        <ul><li>Everything in Website</li><li>WhatsApp ordering with cart</li><li>Table booking</li><li>QR menu for every table</li><li>Google review link for guests</li></ul>
+        <a class="btn" href="https://wa.me/919967672640?text=Hi%2C%20Bhumi%20ke%20liye%20Website%20%2B%20Orders%20plan%20ke%20baare%20mein%20baat%20karni%20hai" target="_blank" rel="noopener">Choose Website + Orders</a></div>
+      <div class="tier"><h3>Smart Restaurant</h3><div class="amt">₹30,000</div><div class="mo">one time, then ₹2,500 a month</div>
+        <ul><li>Everything in Website + Orders</li><li>Owner dashboard: orders and bookings</li><li>Customer list from every order</li><li>Birthday and festival offers on WhatsApp</li><li>Daily sales summary</li></ul>
+        <a class="btn" href="https://wa.me/919967672640?text=Hi%2C%20Bhumi%20ke%20liye%20Smart%20Restaurant%20plan%20ke%20baare%20mein%20baat%20karni%20hai" target="_blank" rel="noopener">Choose Smart Restaurant</a></div>
+    </div>
+    <p class="fine">Ready in 5 to 7 days after we get your menu and photos. Baxa Automation, Mumbai. WhatsApp +91 99676 72640.</p>
+  </div>
+</section>
+
+<div class="cart" id="cart"><span id="ccount">0 items</span><span id="ctotal">₹0</span><button class="btn" id="cgo">Send order</button></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-h">
+  <div class="box" style="position:relative">
+    <h3 id="sh-h">Your order</h3>
+    <pre id="sh-msg"></pre>
+    <p class="note">Demo: on your live site this message goes straight to Bhumi's WhatsApp.</p>
+    <a class="btn gold" id="sh-wa" href="#" target="_blank" rel="noopener">Open in WhatsApp</a>
+    <button class="cl" id="sh-x">Close</button>
+  </div>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+const IMG = id => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=240`;
+const MENU = [
+ ['Starters','Paneer Tikka','Hung-curd marinade, clay oven',299,1,3928854],
+ ['Starters','Tandoori Paneer Skillet','Peppers, onion, mint chutney',319,1,33430556],
+ ['Starters','Hara Bhara Kebab','Spinach, peas, cashew',249,1,0],
+ ['Starters','Chicken Tikka','Smoky, with lemon and onion',349,0,0],
+ ['Starters','Seekh Kebab','Minced mutton, charcoal grilled',369,0,0],
+ ['Mains','Bhumi Dal Makhani','Overnight black dal, white butter',329,1,28674557],
+ ['Mains','Paneer Makhani','Tomato, cashew, kasuri methi',339,1,12737805],
+ ['Mains','Chole Puri','Pindi chole, two puris, pickle',219,1,36388454],
+ ['Mains','Butter Chicken','The classic, with naan',419,0,20446397],
+ ['Mains','Royal Veg Thali','Unlimited at lunch',399,1,39977161],
+ ['Biryani','Veg Dum Biryani','Saffron rice, seasonal veg',299,1,0],
+ ['Biryani','Chicken Dum Biryani','With salan and raita',389,0,28674660],
+ ['Biryani','Mutton Biryani','Slow dum, tender mutton',469,0,5695615],
+ ['Breads','Tandoori Roti','Butter or plain',35,1,0],
+ ['Breads','Garlic Naan','Fresh from the tandoor',79,1,0],
+ ['Breads','Laccha Paratha','Flaky, layered',69,1,0],
+ ['Desserts','Gulab Jamun','Two pieces, served warm',99,1,37219215],
+ ['Desserts','Kulfi Falooda','Rabdi kulfi, rose, falooda',149,1,0]
+];
+const CATS = ['All','Starters','Mains','Biryani','Breads','Desserts'];
+let cat = 'All', vegOnly = false; const cart = {};
+const $ = s => document.querySelector(s);
+const rs = n => '₹' + n.toLocaleString('en-IN');
+$('#tabs').innerHTML = CATS.map(c => `<button aria-pressed="${c === cat}" data-c="${c}">${c}</button>`).join('');
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.c; [...$('#tabs').children].forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+$('#veg').addEventListener('click', () => { vegOnly = !vegOnly; $('#veg').setAttribute('aria-pressed', vegOnly); draw(); });
+function draw() {
+  $('#mlist').innerHTML = MENU.map((m, i) => [m, i]).filter(([m]) => (cat === 'All' || m[0] === cat) && (!vegOnly || m[4])).map(([m, i]) => `
+    <div class="it">${m[5] ? `<img class="ph" loading="lazy" src="${IMG(m[5])}" alt="${m[1]}">` : `<div class="ph" style="display:grid;place-items:center;font-family:var(--serif);font-size:30px;font-style:italic;color:var(--gold)">${m[1][0]}</div>`}
+      <div><h4><span class="mk ${m[4] ? '' : 'nv'}"></span>${m[1]}</h4><p>${m[2]}</p></div>
+      <div class="r"><div class="pr">${rs(m[3])}</div><button class="add ${cart[i] ? 'on' : ''}" data-i="${i}">${cart[i] ? 'Added ' + cart[i] : 'Add'}</button></div></div>`).join('');
+}
+$('#mlist').addEventListener('click', e => { const b = e.target.closest('.add'); if (!b) return; const i = b.dataset.i; cart[i] = (cart[i] || 0) + 1; draw(); upd(); });
+function upd() {
+  const ks = Object.keys(cart), n = ks.reduce((a, k) => a + cart[k], 0), t = ks.reduce((a, k) => a + cart[k] * MENU[k][3], 0);
+  $('#ccount').textContent = n + (n === 1 ? ' item' : ' items'); $('#ctotal').textContent = rs(t); $('#cart').classList.toggle('on', n > 0);
+}
+function sheet(title, msg) {
+  $('#sh-h').textContent = title; $('#sh-msg').textContent = msg; $('#sh-wa').href = 'https://wa.me/?text=' + encodeURIComponent(msg); $('#sheet').classList.add('on');
+}
+$('#cgo').addEventListener('click', () => {
+  const ks = Object.keys(cart); const t = ks.reduce((a, k) => a + cart[k] * MENU[k][3], 0);
+  sheet('Your order', 'Hi Bhumi, I would like to order:\n' + ks.map(k => `${cart[k]} x ${MENU[k][1]} (${rs(cart[k] * MENU[k][3])})`).join('\n') + `\n\nTotal: ${rs(t)}\nDelivery / Takeaway: `);
+});
+$('#sh-x').addEventListener('click', () => $('#sheet').classList.remove('on'));
+$('#sheet').addEventListener('click', e => { if (e.target.id === 'sheet') $('#sheet').classList.remove('on'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#sheet').classList.remove('on'); });
+let guests = 2;
+$('#seats').innerHTML = [1,2,3,4,5,6,'8+'].map(g => `<button type="button" aria-pressed="${g === guests}" data-g="${g}">${g}</button>`).join('');
+$('#seats').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; guests = b.dataset.g; [...$('#seats').children].forEach(x => x.setAttribute('aria-pressed', x === b)); });
+const d = $('#bk').d; const today = new Date(); d.min = today.toISOString().slice(0, 10); d.value = d.min;
+$('#bk').addEventListener('submit', e => { e.preventDefault(); const f = e.target;
+  const dt = new Date(f.d.value + 'T00:00').toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short'});
+  sheet('Your table', `Hi Bhumi, please book a table.\nName: ${f.n.value}\nPhone: ${f.p.value}\nDate: ${dt}\nTime: ${f.t.value}\nGuests: ${guests}` + (f.o.value ? `\nOccasion: ${f.o.value}` : ''));
+});
+draw();
+const nav = $('#nav'); addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > 40), {passive: true});
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold: .12});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
